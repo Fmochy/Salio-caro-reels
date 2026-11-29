@@ -540,5 +540,15 @@
   "slug": "2026-11-28-manana-tesla-2022",
   "gancho": "Tesla llegó a perder un 74 % en bolsa, y tardó más de 3 años en volver.",
   "formula": "1 Confesión de coste"
+ },
+ {
+  "fecha": "2026-11-29",
+  "empresa": "Wall Street (S&P 500, covid 2020)",
+  "caso": "19-feb-2020: el S&P 500 cierra en 3.386,15 (récord); 16-mar-2020 cae un 12 % (Dow -12,9 %, Nasdaq -12,3 %), peor día desde 1987; 23-mar-2020 toca fondo en 2.237,40 (-33,9 % en 23 sesiones, el mercado bajista más rápido de la historia); con la Fed bajando tipos casi a cero recupera el récord el 18-ago-2020 (3.389,78)",
+  "formato": "reel",
+  "franja": "11:30",
+  "slug": "manana-covid-sp500",
+  "gancho": "El S&P 500 se hundió un 34 % en solo 23 sesiones, la caída más rápida de su historia.",
+  "formula": "1 Confesión de coste"
  }
 ]

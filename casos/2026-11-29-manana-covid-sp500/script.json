@@ -1,0 +1,247 @@
+{
+ "formato": "terminal",
+ "slug": "manana-covid-sp500",
+ "company": "Wall Street (S&P 500, covid 2020)",
+ "tipo": "historia",
+ "hook_formula": "1 Confesión de coste",
+ "hook": {
+  "top": "Wall Street, covid 2020",
+  "big": "-34%",
+  "bottom": "en solo 23 sesiones",
+  "color": "red",
+  "photo": "img/fidi.jpg"
+ },
+ "portada": {
+  "titulo": "El crac del covid en Wall Street",
+  "big": "-34 %",
+  "sub": "en 23 sesiones, el más rápido",
+  "photo": "img/fidi.jpg",
+  "color": "red",
+  "tag": "HISTORIA"
+ },
+ "ticker": [
+  [
+   "S&P 500 16-MAR-2020",
+   -12.0
+  ],
+  [
+   "DOW 16-MAR-2020",
+   -12.9
+  ],
+  [
+   "NASDAQ 16-MAR-2020",
+   -12.3
+  ],
+  [
+   "S&P 19-FEB/23-MAR",
+   -33.9
+  ]
+ ],
+ "series": {
+  "spx": {
+   "name": "S&P 500",
+   "sub": "dic 2019-mar 2020 · cierre diario",
+   "pre": "",
+   "close": [
+    3113.87,
+    3093.2,
+    3112.76,
+    3117.43,
+    3145.91,
+    3135.96,
+    3132.52,
+    3141.63,
+    3168.57,
+    3168.8,
+    3191.45,
+    3192.52,
+    3191.14,
+    3205.37,
+    3221.22,
+    3224.01,
+    3223.38,
+    3239.91,
+    3240.02,
+    3221.29,
+    3230.78,
+    3257.85,
+    3234.85,
+    3246.28,
+    3237.18,
+    3253.05,
+    3274.7,
+    3265.35,
+    3288.13,
+    3283.15,
+    3289.29,
+    3316.81,
+    3329.62,
+    3320.79,
+    3321.75,
+    3325.54,
+    3295.47,
+    3243.63,
+    3276.24,
+    3273.4,
+    3283.66,
+    3225.52,
+    3248.92,
+    3297.59,
+    3334.69,
+    3345.78,
+    3327.71,
+    3352.09,
+    3357.75,
+    3379.45,
+    3373.94,
+    3380.16,
+    3370.29,
+    3386.15,
+    3373.23,
+    3337.75,
+    3225.89,
+    3128.21,
+    3116.39,
+    2978.76,
+    2954.22,
+    3090.23,
+    3003.37,
+    3130.12,
+    3023.94,
+    2972.37,
+    2746.56,
+    2882.23,
+    2741.38,
+    2480.64,
+    2711.02,
+    2386.13,
+    2529.19,
+    2398.1,
+    2409.39,
+    2304.92,
+    2237.4
+   ],
+   "labels": [
+    [
+     0,
+     "dic 19"
+    ],
+    [
+     21,
+     "ene 20"
+    ],
+    [
+     42,
+     "feb 20"
+    ],
+    [
+     61,
+     "mar 20"
+    ]
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "El S&P quinientos se hundió un treinta y cuatro por ciento en solo veintitrés sesiones, la caída más rápida de su historia.",
+   "show": "El S&P 500 se hundió un 34 % en solo 23 sesiones, la caída más rápida de su historia.",
+   "v": {
+    "type": "titular",
+    "photo": "img/fidi.jpg",
+    "heads": [
+     {
+      "tag": "HISTORIA · 2020",
+      "text": "El covid hunde Wall Street"
+     },
+     {
+      "tag": "19 FEB - 23 MAR",
+      "text": "-34 % en 23 sesiones"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El diecinueve de febrero de dos mil veinte cerraba en récord, a tres mil trescientos ochenta y seis puntos.",
+   "show": "El 19 de febrero de 2020 cerraba en récord, a 3.386 puntos.",
+   "v": {
+    "type": "cifra",
+    "value": 3386.15,
+    "dec": 2,
+    "label": "récord de cierre · 19-feb-2020",
+    "color": "amber",
+    "photo": "img/nyse.jpg",
+    "name": "S&P 500 · Nueva York"
+   }
+  },
+  {
+   "say": "Llega el covid, y el dieciséis de marzo cae un doce por ciento, su peor día desde mil novecientos ochenta y siete.",
+   "show": "Llega el covid, y el 16 de marzo cae un 12 %, su peor día desde 1987.",
+   "v": {
+    "type": "grafica",
+    "serie": "spx",
+    "titulo": "S&P 500",
+    "draw": 0.7,
+    "marca": {
+     "dias": 23,
+     "texto": "-33,9 %"
+    }
+   }
+  },
+  {
+   "say": "¿Y lo más loco? Con la Fed bajando los tipos casi a cero, recupera el récord en agosto, solo seis meses después.",
+   "show": "¿Y lo más loco? Con la Fed bajando los tipos casi a 0, recupera el récord en agosto, solo 6 meses después.",
+   "v": {
+    "type": "barras",
+    "titulo": "S&P 500 (cierre)",
+    "items": [
+     [
+      "Récord · 19 feb",
+      3386.15,
+      "3.386",
+      "dim"
+     ],
+     [
+      "Fondo · 23 mar",
+      2237.4,
+      "2.237",
+      "red"
+     ],
+     [
+      "Vuelve · 18 ago",
+      3389.78,
+      "3.390",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "La gran pregunta: ¿tú habrías vendido en pleno pánico?",
+   "show": "La gran pregunta: ¿tú habrías vendido en pleno pánico?",
+   "v": {
+    "type": "titular",
+    "photo": "img/powell.jpg",
+    "heads": [
+     {
+      "tag": "LA GRAN PREGUNTA",
+      "text": "¿Habrías vendido en el pánico?"
+     }
+    ],
+    "texto": "No es recomendación de inversión"
+   }
+  }
+ ],
+ "caption": "Crac del covid en Wall Street: el S&P 500 se hundió un 34 % en solo 23 sesiones, la caída más rápida de su historia 📉\n\n👉 El 19 de febrero de 2020 el S&P 500 cerró en 3.386,15 puntos, su récord\n👉 El 16 de marzo, con la pandemia, cayó un 12 % (el Dow Jones un 12,9 %), su peor día desde el Lunes Negro de 1987\n👉 El 23 de marzo tocó fondo en 2.237,40 puntos (-33,9 %); con la Fed bajando los tipos casi a cero, volvió al récord el 18 de agosto (3.389,78)\n\nUno de los cracs más famosos de la historia de la bolsa y el que menos duró.\n\n¿Tú habrías vendido en pleno pánico o habrías aguantado? Cuéntamelo en comentarios.\n\nSigue a @cerro.en.rojo: un crac de la bolsa cada día\nInformación divulgativa. No es recomendación de inversión.\n\n#bolsa #wallstreet #sp500 #covid19 #historiadelabolsa",
+ "alt": "Reel sobre el crac del covid en Wall Street: el S&P 500 pasó de su récord de 3.386 puntos el 19 de febrero de 2020 a 2.237 el 23 de marzo (-34 % en 23 sesiones) y recuperó el récord en agosto de 2020. Historia de la bolsa explicada.",
+ "sources": [
+  "https://fortune.com/2020/08/18/sp-500-new-record-pandemic/",
+  "https://www.pbs.org/newshour/economy/sp-500-closes-at-a-record-erasing-last-of-pandemic-losses",
+  "https://www.npr.org/sections/coronavirus-live-updates/2020/08/18/903252878/the-big-comeback-s-p-500-closes-at-record-high-6-months-after-coronavirus-plunge",
+  "https://benzinga.com/news/20/08/17146800/s-p-500-closes-at-new-record-high-recovering-from-coronavirus-plunge",
+  "https://www.pbs.org/newshour/economy/dow-dives-2997-points-on-fears-pandemic-will-cause-recession",
+  "https://fortune.com/2020/03/16/coronavirus-stock-market-news-dow-jones-sp-500-drop/",
+  "https://www.axios.com/2020/03/16/coronavirus-stock-market-halted-again",
+  "https://www.cnbc.com/2020/03/15/traders-await-futures-open-after-fed-cuts-rates-launches-easing-program.html",
+  "https://finance.yahoo.com/quote/%5EGSPC/history/"
+ ]
+}
