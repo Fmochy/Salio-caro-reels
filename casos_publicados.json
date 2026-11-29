@@ -550,5 +550,15 @@
   "slug": "manana-covid-sp500",
   "gancho": "El S&P 500 se hundió un 34 % en solo 23 sesiones, la caída más rápida de su historia.",
   "formula": "1 Confesión de coste"
+ },
+ {
+  "fecha": "2026-11-29",
+  "empresa": "Intel (burbuja puntocom)",
+  "caso": "31-ago-2000: Intel cierra en 74,88 $ (máximo); 23-feb-2009 cierra en 12,08 $ (-83,9 %); no supera aquel cierre hasta el 24-abr-2026 (82,54 $, +23,6 % ese día tras resultados), casi 26 años después",
+  "formato": "reel",
+  "franja": "19:30",
+  "slug": "2026-11-29-intel-puntocom",
+  "gancho": "Intel llegó a perder casi un 84 % en bolsa, y tardó casi 26 años en recuperarse.",
+  "formula": "1 Confesión de coste"
  }
 ]
