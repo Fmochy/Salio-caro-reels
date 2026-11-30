@@ -901,18 +901,18 @@ Antes de generar, repasa `say`, `show` y `caption`:
 ## 8. Aprendizajes de la cuenta (lo actualiza la auditoría semanal; tiene prioridad sobre las reglas generales)
 
 <!-- APRENDIZAJES:INICIO -->
-Auditoría 23-11-2026 · 40 reels en Metricool (26-oct a 20-nov; mediana 125 vis.). El 80 % se queda en 100–145; solo 5 pasan de 2×.
-- Top: S&P 500 2008 7,4× (933 vis.), Nasdaq puntocom 7,1× (887) e Ibex 2007 6,1× (764); después Pescanova 4,5× e Ibex puntocom 2,1×.
-  Todos son "1 Confesión de coste" de HISTORIA: máximo → caída en % → "y tardó N años en volver". Esta plantilla es la prioridad nº 1.
-- Lo que gana no es "España" sino un crac grande y conocido con cifra brutal (-55 % o más) y años de recuperación. DIA, Grifols,
-  Repsol e Inditex (españoles) se quedan en 1,0×; Nikkei y Crac del 29 en 0,9×: evita cracs demasiado lejanos o ajenos.
-- Actualidad "hoy" (fórmula 23 La estadística, 15 reels): mediana 0,92×, 61–74 % se salta el reel en 3 s frente a 48–54 % del top.
-  En la franja de 19:30 usa actualidad solo si el movimiento es histórico (≥10 % en un índice o récord); si no, otro caso de historia.
-- Peores: Fagor 0,17×, Anthropic OPV 0,31× (26 El superlativo, 2,9 s vistos) y CoreWeave 0,64×. Top = 10–13 s vistos; abre con la cifra de caída.
-- Compartidos = 1 en 40 reels y guardados casi 0; ~2.600 vis. del 7-8 nov solo dieron +3 seguidores (8 en total). Problema de perfil/llamada:
-  cambia el cierre a UNA sola petición ("Sigue a @cerro.en.rojo: un crac de la bolsa cada día") y quita "dale a like y guárdalo".
-- Desde el 14-nov los reels salen a horas irregulares (07:40–17:05) y faltan en Metricool Telefónica, Brexit, Meta, Endesa y Solaria:
-  comprueba que cada reel queda programado a 11:30/19:30 y que su fecha en casos_publicados.json coincide con la real.
+Auditoría 30-11-2026 · 35 reels con datos en Metricool (2-nov a 29-nov; mediana 132 vis.). Solo 6 pasan de 4×; el resto, 0,9–2×.
+- Top: Solaria 9,9× (1.300 vis., "se hundió un 98 % y luego multiplicó por 100"), S&P 500 2008 7,1×, Nasdaq puntocom 6,7×, Ibex +14 % 2010 5,9×, Ibex 2007 5,8×, Pescanova 4,3×.
+  Prioridad nº 1: crac o récord HISTÓRICO de un ÍNDICE (Ibex, S&P, Nasdaq) o una historia española con giro (caída brutal y luego remontada, o escándalo).
+- La plantilla "X llegó a perder un N % y tardó N años" aplicada a UNA empresa extranjera se queda en ~1× (Cisco, Microsoft, Tesla, Nokia 1,6×, Nvidia 1,5×).
+  No la uses dos días seguidos; si es empresa, que tenga giro o drama (quiebra, fraude, rebote x10) y dilo en la 1ª frase.
+- Funciona también el superlativo histórico ("mayor subida de su historia": Ibex 2010 5,9×), pero NO aplicado a actualidad (Anthropic OPV 0,3×).
+- Actualidad "hoy" (23 La estadística, 11 reels): mediana 0,89×, 26–41 % de vista >3 s frente a 46–62 % del top. Solo si el movimiento es histórico.
+- Top = 10–14 s de visionado medio; peores = 3–5 s. Abre con la cifra más brutal en el primer segundo, sin contexto previo.
+- Compartidos 4 y guardados 11 en 35 reels; seguidores de 1 a 10 en el mes y solo +1 la última semana, aunque Solaria llegó a 1.124 personas:
+  sigue siendo problema de perfil (bio, foto, reels fijados), no de gancho. Mantén una sola llamada al final ("Sigue a @cerro.en.rojo: un crac de la bolsa cada día").
+- Siguen faltando reels en Metricool (Meta, Amazon, Bitcoin, Petróleo, Citigroup…), Netflix tiene 1 vis., Tesla salió sin caption y las horas van de 06:26 a 20:31:
+  verifica que cada reel queda programado a 11:30/19:30 con caption. Los domingos concentran 3 de los 5 mejores (dato débil, n=5).
 <!-- APRENDIZAJES:FIN -->
 
 ## 9. Ejemplo antiguo de tarjetas (NO lo imites en longitud ni formato: manda la sección 3c)
