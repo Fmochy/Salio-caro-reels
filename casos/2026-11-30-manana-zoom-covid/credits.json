@@ -1,0 +1,20 @@
+[
+ {
+  "file": "File:Eric Yuan 2025 (cropped).jpg",
+  "dest": "yuan.jpg",
+  "author": "TechCrunch",
+  "license": "CC BY 4.0"
+ },
+ {
+  "file": "File:Video Conference Using Laptop.jpg",
+  "dest": "videollamada.jpg",
+  "author": "Project Kei",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "file": "File:NASA Mars Perseverance on Nasdaq MarketSite (NHQ202102180117).jpg",
+  "dest": "nasdaq.jpg",
+  "author": "NASA/Emma Howells",
+  "license": "Public domain"
+ }
+]
