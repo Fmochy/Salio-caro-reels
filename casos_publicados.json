@@ -580,5 +580,15 @@
   "slug": "2026-11-30-sabadell-x14",
   "gancho": "El Banco Sabadell llegó a valer 25 céntimos por acción, y hoy vale casi 14 veces más.",
   "formula": "1 Confesión de coste"
+ },
+ {
+  "fecha": "2026-12-02",
+  "empresa": "Alibaba (Jack Ma)",
+  "caso": "27-oct-2020: Alibaba cierra en 317,14 $ (récord) y vale más de 840.000 M$; tras las críticas de Jack Ma a los reguladores chinos, el 3-nov-2020 China frena la OPV de Ant (-8,1 %), el 24-dic abre investigación antimonopolio (-13,3 %, peor día) y en abr-2021 multa récord de 18.200 M de yuanes; 24-oct-2022 cierra en 63,15 $ (-80,1 %), por debajo de su OPV de 68 $ (sep-2014)",
+  "formato": "reel",
+  "franja": "11:30",
+  "slug": "manana-alibaba-jackma",
+  "gancho": "Alibaba, la dueña de AliExpress, llegó a hundirse un 80 % en bolsa.",
+  "formula": "1 Confesión de coste"
  }
 ]
