@@ -590,5 +590,15 @@
   "slug": "manana-alibaba-jackma",
   "gancho": "Alibaba, la dueña de AliExpress, llegó a hundirse un 80 % en bolsa.",
   "formula": "1 Confesión de coste"
+ },
+ {
+  "fecha": "2026-12-02",
+  "empresa": "Wirecard",
+  "caso": "Fraude de Wirecard: entra en el DAX en sep-2018; 18-jun-2020 reconoce que faltan 1.900 M€ y cae un 61,8 % en un día; 25-jun pide la insolvencia (-71,3 %); 9-jul cierra en 2,48 € (-97,8 % en el año). Programado en Metricool por otra sesión (creado 15:40), sin carpeta en el repo",
+  "formato": "reel",
+  "franja": "19:30",
+  "slug": "wirecard-metricool",
+  "gancho": "",
+  "formula": ""
  }
 ]
