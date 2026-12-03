@@ -600,5 +600,15 @@
   "slug": "wirecard-metricool",
   "gancho": "",
   "formula": ""
+ },
+ {
+  "fecha": "2026-12-03",
+  "empresa": "Bolsa de Japón (Nikkei 2024)",
+  "caso": "5-ago-2024: el Nikkei 225 cae un 12,4 % (-4.451,28 puntos, récord) hasta 31.458,42, peor día desde 1987, tras la subida de tipos del Banco de Japón (31-jul) y el desmontaje del carry trade del yen; -25,5 % desde el récord de 42.224,02 del 11-jul; S&P 500 -3,0 %, Nasdaq -3,4 %, Ibex 35 -2,3 %; el 6-ago rebota un 10,2 % (+3.217 puntos, récord)",
+  "formato": "reel",
+  "franja": "11:30",
+  "slug": "2026-12-03-manana-nikkei-2024",
+  "gancho": "El 5 de agosto de 2024, la bolsa de Japón se hundió un 12,4 % en un solo día.",
+  "formula": "23 La estadística"
  }
 ]

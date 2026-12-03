@@ -1,0 +1,270 @@
+{
+ "formato": "terminal",
+ "slug": "manana-nikkei-2024",
+ "company": "Bolsa de Japón (Nikkei 2024)",
+ "tipo": "historia",
+ "hook_formula": "23 La estadística",
+ "hook": {
+  "top": "Bolsa de Japón, 2024",
+  "big": "-12,4 %",
+  "bottom": "en un solo día",
+  "color": "red",
+  "photo": "img/tse.jpg"
+ },
+ "portada": {
+  "titulo": "El crac de Japón de 2024",
+  "big": "-12,4 %",
+  "sub": "y al día siguiente +10,2 %",
+  "photo": "img/tse.jpg",
+  "color": "red",
+  "tag": "HISTORIA"
+ },
+ "ticker": [
+  [
+   "NIKKEI 5-AGO-2024",
+   -12.4
+  ],
+  [
+   "TOPIX",
+   -12.23
+  ],
+  [
+   "KOSPI",
+   -8.77
+  ],
+  [
+   "NASDAQ",
+   -3.43
+  ],
+  [
+   "S&P 500",
+   -3.0
+  ],
+  [
+   "DOW",
+   -2.6
+  ],
+  [
+   "IBEX 35",
+   -2.34
+  ],
+  [
+   "DAX",
+   -1.82
+  ]
+ ],
+ "series": {
+  "n225": {
+   "name": "Nikkei 225",
+   "sub": "may-ago 2024 · cierre diario",
+   "pre": "",
+   "close": [
+    38274.05,
+    38236.07,
+    38835.1,
+    38202.37,
+    38073.98,
+    38229.11,
+    38179.46,
+    38356.06,
+    38385.73,
+    38920.26,
+    38787.38,
+    39069.68,
+    38946.93,
+    38617.1,
+    39103.22,
+    38646.11,
+    38900.02,
+    38855.37,
+    38556.87,
+    38054.13,
+    38487.9,
+    38923.03,
+    38837.46,
+    38490.17,
+    38703.51,
+    38683.93,
+    39038.16,
+    39134.79,
+    38876.71,
+    38720.47,
+    38814.56,
+    38102.44,
+    38482.11,
+    38570.76,
+    38633.02,
+    38596.47,
+    38804.65,
+    39173.15,
+    39667.07,
+    39341.54,
+    39583.08,
+    39631.06,
+    40074.69,
+    40580.76,
+    40913.65,
+    40912.37,
+    40780.7,
+    41580.17,
+    41831.99,
+    42224.02,
+    41190.68,
+    41275.08,
+    41097.69,
+    40126.35,
+    40063.79,
+    39599.0,
+    39594.39,
+    39154.85,
+    37869.51,
+    37667.41,
+    38468.63,
+    38525.95,
+    39101.82,
+    38126.33,
+    35909.7,
+    31458.42
+   ],
+   "labels": [
+    [
+     0,
+     "may"
+    ],
+    [
+     21,
+     "jun"
+    ],
+    [
+     41,
+     "jul"
+    ],
+    [
+     63,
+     "ago"
+    ]
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "El cinco de agosto de dos mil veinticuatro, la bolsa de Japón se hundió un doce coma cuatro por ciento en un solo día.",
+   "show": "El 5 de agosto de 2024, la bolsa de Japón se hundió un 12,4 % en un solo día.",
+   "v": {
+    "type": "titular",
+    "photo": "img/tse.jpg",
+    "heads": [
+     {
+      "tag": "5 AGO 2024",
+      "text": "El Nikkei se hunde un 12,4 %"
+     },
+     {
+      "tag": "HISTORIA",
+      "text": "Su peor día desde 1987"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Venía de su récord en julio, y en tres semanas se dejó más de un veinticinco por ciento.",
+   "show": "Venía de su récord en julio, y en 3 semanas se dejó más de un 25 %.",
+   "v": {
+    "type": "grafica",
+    "serie": "n225",
+    "titulo": "Nikkei 225",
+    "draw": 0.6,
+    "marca": {
+     "dias": 16,
+     "texto": "-25,5 %"
+    }
+   }
+  },
+  {
+   "say": "Japón acababa de subir los tipos, el yen se disparó y los que se habían endeudado en yenes vendieron en masa.",
+   "show": "Japón acababa de subir los tipos, el yen se disparó y los que se habían endeudado en yenes vendieron en masa.",
+   "v": {
+    "type": "cifra",
+    "value": 4451,
+    "dec": 0,
+    "prefix": "-",
+    "suffix": " pts",
+    "label": "récord de caída en puntos",
+    "color": "red",
+    "photo": "img/ueda.jpg",
+    "name": "Kazuo Ueda · Banco de Japón"
+   }
+  },
+  {
+   "say": "El pánico dio la vuelta al mundo: Wall Street cayó un tres por ciento y el Ibex, más de un dos.",
+   "show": "El pánico dio la vuelta al mundo: Wall Street cayó un 3 % y el Ibex, más de un 2 %.",
+   "v": {
+    "type": "barras",
+    "titulo": "Caídas del 5 de agosto de 2024",
+    "items": [
+     [
+      "Nikkei",
+      12.4,
+      "-12,4 %",
+      "red"
+     ],
+     [
+      "S&P 500",
+      3.0,
+      "-3,0 %",
+      "amber"
+     ],
+     [
+      "Ibex 35",
+      2.34,
+      "-2,3 %",
+      "dim"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Y al día siguiente, rebote del diez por ciento, la mayor subida en puntos de su historia.",
+   "show": "Y al día siguiente, rebote del 10 %, la mayor subida en puntos de su historia.",
+   "v": {
+    "type": "cifra",
+    "value": 10.2,
+    "dec": 1,
+    "prefix": "+",
+    "suffix": " %",
+    "label": "6 ago 2024 · récord de subida en puntos",
+    "color": "green"
+   }
+  },
+  {
+   "say": "La gran pregunta: ¿fue solo pánico o un aviso?",
+   "show": "La gran pregunta: ¿fue solo pánico o un aviso?",
+   "v": {
+    "type": "titular",
+    "photo": "img/tse.jpg",
+    "heads": [
+     {
+      "tag": "LA GRAN PREGUNTA",
+      "text": "¿Pánico o aviso?"
+     }
+    ],
+    "texto": "No es recomendación de inversión"
+   }
+  }
+ ],
+ "caption": "Crac de la bolsa de Japón: el 5 de agosto de 2024 el Nikkei se hundió un 12,4 % en un solo día, su peor sesión desde 1987 📉\n\n👉 Perdió 4.451 puntos y cerró en 31.458, la mayor caída en puntos de su historia. Desde su récord del 11 de julio (42.224) se había dejado más de un 25 % en tres semanas\n👉 El Banco de Japón había subido los tipos el 31 de julio, el yen se disparó y muchos inversores que se habían endeudado en yenes para comprar bolsa vendieron a la vez (el famoso carry trade), con un dato de empleo flojo en EE. UU. de fondo\n👉 El pánico dio la vuelta al mundo: S&P 500 -3 %, Nasdaq -3,4 %, Ibex 35 -2,3 %. Y al día siguiente el Nikkei rebotó un 10,2 %, la mayor subida en puntos de su historia\n\n¿Tú qué crees que fue: pánico pasajero o un aviso? Te leo en comentarios 👇\n\nSíguenos para entender la bolsa cada día, dale a like y guárdalo 📌\nInformación divulgativa. No es recomendación de inversión.\n\n#bolsa #inversion #nikkei #japon #crashbursatil",
+ "alt": "Reel sobre el crac de la bolsa de Japón del 5 de agosto de 2024: el Nikkei 225 se hundió un 12,4 % en un día, su peor sesión desde 1987, y al día siguiente rebotó un 10,2 %. Historia de la bolsa explicada.",
+ "sources": [
+  "https://finance.yahoo.com/quote/%5EN225/history/",
+  "https://news.rthk.hk/rthk/en/component/k2/1764814-20240805.htm",
+  "https://business.inquirer.net/?p=473120",
+  "https://abcnews.go.com/US/wireStory/japans-benchmark-nikkei-225-stock-index-tumbles-12-112569010",
+  "https://business.inquirer.net/?p=473335",
+  "https://abcnews.go.com/US/wireStory/japans-benchmark-nikkei-225-index-soars-10-day-112597315",
+  "https://www.investing.com/news/economy-news/japanese-shares-rebound-sharply-in-opening-trade-after-rout-3555863",
+  "https://foreignpolicy.com/2024/08/08/japan-crash-yen-carry-trade-global-markets/",
+  "https://bnnbloomberg.ca/business/international/2024/08/05/boj-under-fire-for-rate-hike-timing-after-japan-market-meltdown",
+  "https://www.elindependiente.com/economia/2024/08/05/lunes-negro-bursatil-las-dudas-de-los-inversores-hacen-saltar-las-alarmas/",
+  "https://finance.yahoo.com/quote/%5EIBEX/history/",
+  "https://finance.yahoo.com/quote/%5EGSPC/history/"
+ ]
+}
