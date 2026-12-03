@@ -1,0 +1,26 @@
+[
+ {
+  "file": "File:Steve Jobs Headshot 2010-CROP.jpg",
+  "dest": "jobs.jpg",
+  "author": "Matthew Yohe",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "file": "File:Steve Jobs and Bill Gates (522695099).jpg",
+  "dest": "jobsgates.jpg",
+  "author": "Joi Ito",
+  "license": "CC BY 2.0"
+ },
+ {
+  "file": "File:Bill Gates July 2014.jpg",
+  "dest": "gates.jpg",
+  "author": "DFID",
+  "license": "CC BY 2.0"
+ },
+ {
+  "file": "File:Apple Headquarters in Cupertino.jpg",
+  "dest": "sede.jpg",
+  "author": "Joe Ravi",
+  "license": "CC BY-SA 3.0"
+ }
+]

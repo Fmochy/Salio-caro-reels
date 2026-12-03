@@ -1,0 +1,321 @@
+{
+ "formato": "terminal",
+ "slug": "apple-microsoft-1997",
+ "company": "Apple",
+ "tipo": "historia",
+ "hook_formula": "21 Empezar a mitad de frase (giro del rival)",
+ "hook": {
+  "top": "Apple, casi en quiebra",
+  "big": "150 M$",
+  "bottom": "y la salvó Microsoft",
+  "color": "green",
+  "photo": "img/jobsgates.jpg"
+ },
+ "portada": {
+  "titulo": "Microsoft rescató a Apple en 1997",
+  "big": "+33 %",
+  "sub": "en un día, y en 2018 valía un billón",
+  "photo": "img/jobsgates.jpg",
+  "color": "green",
+  "tag": "HISTORIA"
+ },
+ "ticker": [
+  [
+   "AAPL 06-AGO-97",
+   33.2
+  ],
+  [
+   "NASDAQ",
+   0.6
+  ],
+  [
+   "S&P 500",
+   0.8
+  ],
+  [
+   "DOW",
+   0.9
+  ],
+  [
+   "MSFT",
+   0.1
+  ]
+ ],
+ "series": {
+  "aapl": {
+   "name": "Apple (AAPL)",
+   "sub": "1997 · cierre diario",
+   "pre": "$",
+   "close": [
+    21.0,
+    21.75,
+    17.87,
+    17.5,
+    17.62,
+    17.75,
+    18.25,
+    18.12,
+    17.87,
+    17.25,
+    16.75,
+    16.75,
+    16.94,
+    17.25,
+    17.19,
+    17.25,
+    16.88,
+    16.63,
+    16.63,
+    16.63,
+    16.75,
+    16.63,
+    16.31,
+    15.38,
+    15.25,
+    16.0,
+    15.81,
+    15.63,
+    15.69,
+    15.75,
+    16.12,
+    16.31,
+    17.87,
+    17.62,
+    17.0,
+    16.37,
+    16.63,
+    16.88,
+    17.13,
+    17.0,
+    16.25,
+    16.12,
+    16.5,
+    17.0,
+    16.63,
+    16.5,
+    16.63,
+    16.37,
+    16.25,
+    16.37,
+    16.56,
+    16.5,
+    16.25,
+    16.12,
+    17.25,
+    16.63,
+    16.5,
+    16.5,
+    16.75,
+    18.63,
+    18.25,
+    17.5,
+    18.0,
+    18.88,
+    19.25,
+    19.5,
+    19.13,
+    19.0,
+    18.88,
+    18.25,
+    18.75,
+    18.44,
+    18.56,
+    19.0,
+    18.38,
+    18.0,
+    18.5,
+    18.12,
+    17.87,
+    17.5,
+    17.62,
+    17.69,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    16.88,
+    16.5,
+    17.0,
+    17.06,
+    17.56,
+    17.56,
+    17.69,
+    17.75,
+    17.25,
+    17.0,
+    17.25,
+    16.88,
+    16.63,
+    16.88,
+    17.25,
+    17.0,
+    16.63,
+    16.63,
+    16.94,
+    16.69,
+    16.63,
+    16.69,
+    16.75,
+    16.63,
+    16.25,
+    16.31,
+    16.06,
+    15.81,
+    15.5,
+    16.34,
+    15.94,
+    15.75,
+    15.56,
+    15.38,
+    15.31,
+    15.13,
+    14.69,
+    14.69,
+    14.25,
+    13.19,
+    13.06,
+    13.69,
+    13.81,
+    13.75,
+    13.69,
+    13.25,
+    15.19,
+    15.63,
+    15.94,
+    16.44,
+    17.5,
+    17.34,
+    16.16,
+    16.56,
+    16.12,
+    15.81,
+    16.25,
+    16.44,
+    16.5,
+    17.38,
+    17.5,
+    19.19,
+    19.75,
+    19.75,
+    26.31
+   ],
+   "labels": [
+    [
+     0,
+     "ene"
+    ],
+    [
+     41,
+     "mar"
+    ],
+    [
+     83,
+     "may"
+    ],
+    [
+     125,
+     "jul"
+    ]
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "En mil novecientos noventa y siete Apple estaba casi en quiebra, y quien la salvó fue su gran rival: Microsoft.",
+   "show": "En 1997 Apple estaba casi en quiebra, y quien la salvó fue su gran rival: Microsoft.",
+   "v": {
+    "type": "titular",
+    "photo": "img/jobsgates.jpg",
+    "heads": [
+     {
+      "tag": "HISTORIA · 1997",
+      "text": "Apple, al borde de la quiebra"
+     },
+     {
+      "tag": "GIRO",
+      "text": "Su rival Microsoft la rescata"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ese año perdió unos mil millones de dólares, y su acción llegó a valer trece dólares.",
+   "show": "Ese año perdió unos 1.000 millones de dólares, y su acción llegó a valer 13 dólares.",
+   "v": {
+    "type": "cifra",
+    "value": 1000,
+    "dec": 0,
+    "prefix": "-",
+    "suffix": " M$",
+    "label": "pérdidas de Apple en 1997",
+    "color": "red",
+    "photo": "img/jobs.jpg",
+    "name": "Steve Jobs · Apple"
+   }
+  },
+  {
+   "say": "Entonces Bill Gates mete ciento cincuenta millones, y mira la gráfica: la acción se dispara un treinta y tres por ciento en un día.",
+   "show": "Entonces Bill Gates mete 150 millones, y mira la gráfica: la acción se dispara un 33 % en un día.",
+   "v": {
+    "type": "grafica",
+    "serie": "aapl",
+    "titulo": "Apple (AAPL)",
+    "draw": 0.7,
+    "marca": {
+     "dias": 1,
+     "texto": "+33 %"
+    }
+   }
+  },
+  {
+   "say": "¿Y sabes cuánto valía Apple veintiún años después? Fue la primera empresa de Estados Unidos en llegar al billón de dólares.",
+   "show": "¿Y sabes cuánto valía Apple 21 años después? Fue la primera empresa de Estados Unidos en llegar al billón de dólares.",
+   "v": {
+    "type": "barras",
+    "titulo": "De rescatada a récord",
+    "items": [
+     [
+      "Rescate · 1997",
+      0.15,
+      "150 M$",
+      "dim"
+     ],
+     [
+      "Apple · 2018",
+      1000,
+      "1 billón $",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "La gran pregunta: ¿quién salió ganando con aquel rescate?",
+   "show": "La gran pregunta: ¿quién salió ganando con aquel rescate?",
+   "v": {
+    "type": "titular",
+    "photo": "img/sede.jpg",
+    "heads": [
+     {
+      "tag": "LA GRAN PREGUNTA",
+      "text": "¿Quién ganó con el rescate?"
+     }
+    ],
+    "texto": "No es recomendación de inversión"
+   }
+  }
+ ],
+ "caption": "Apple estuvo casi en quiebra en 1997 y la rescató su gran rival, Microsoft: la acción subió un 33 % en un día 📈\n\n👉 En su año fiscal 1997 Apple perdió unos 1.000 millones de dólares y su acción bajó hasta unos 13 dólares\n👉 El 6 de agosto de 1997, en la Macworld de Boston, Steve Jobs anunció que Microsoft invertía 150 millones en acciones de Apple y mantenía Office para Mac. Ese día la acción pasó de 19,75 a 26,31 dólares: +33 %\n👉 El 2 de agosto de 2018 Apple cerró en 207,39 dólares y se convirtió en la primera empresa de Estados Unidos en valer un billón de dólares\n\nUna de las grandes remontadas de la historia de la bolsa y de Wall Street: de casi quebrar a récord mundial.\n\n¿Quién crees que salió ganando, Apple o Microsoft? Te leo en comentarios.\n\nSigue a @cerro.en.rojo: un crac de la bolsa cada día\nInformación divulgativa. No es recomendación de inversión.\n\n#bolsa #wallstreet #apple #microsoft #historiadelabolsa",
+ "alt": "Reel sobre el rescate de Apple por Microsoft en 1997: con Apple casi en quiebra, Microsoft invirtió 150 millones, la acción subió un 33 % en un día y en 2018 Apple fue la primera empresa de EE. UU. en valer un billón de dólares. Historia de la bolsa.",
+ "sources": [
+  "https://news.microsoft.com/source/1997/08/06/microsoft-and-apple-affirm-commitment-to-build-next-generation-software-for-macintosh/",
+  "https://www.apple.com/it/comunicatistampa/comunicati/970808applemicrosoft.html",
+  "https://www.fool.com/investing/general/2013/08/06/the-day-apple-and-microsoft-traded-places.aspx",
+  "https://appleinsider.com/articles/18/08/06/august-6-1997----the-day-apple-and-microsoft-made-peace",
+  "https://tidbits.com/1997/10/16/apple-posts-161-million-fourth-quarter-loss/",
+  "https://www.mactech.com/1997/10/15/md1-apple-reports-fourth-fiscal-quarter-results/",
+  "https://www.bloomberg.com/news/articles/2018-08-02/apple-share-gains-push-company-to-1-trillion-milestone",
+  "https://www.cbc.ca/lite/story/1.4771428",
+  "https://finance.yahoo.com/quote/AAPL/history (cierres de 1997 sin ajustar por splits: ajustados x112)"
+ ]
+}

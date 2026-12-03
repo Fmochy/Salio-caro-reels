@@ -610,5 +610,15 @@
   "slug": "2026-12-03-manana-nikkei-2024",
   "gancho": "El 5 de agosto de 2024, la bolsa de Japón se hundió un 12,4 % en un solo día.",
   "formula": "23 La estadística"
+ },
+ {
+  "fecha": "2026-12-03",
+  "empresa": "Apple (rescate de Microsoft 1997)",
+  "caso": "FY1997: Apple pierde unos 1.000 M$ y su acción toca ~13 $ (2-jul-1997, sin ajustar); 6-ago-1997 Microsoft invierte 150 M$ (Macworld Boston) y AAPL sube un 33,2 % (19,75 a 26,31 $); 2-ago-2018 cierra en 207,39 $ y es la 1.ª empresa de EE. UU. en valer 1 billón de $",
+  "formato": "reel",
+  "franja": "19:30",
+  "slug": "2026-12-03-apple-microsoft-1997",
+  "gancho": "En 1997 Apple estaba casi en quiebra, y quien la salvó fue su gran rival: Microsoft.",
+  "formula": "21 Empezar a mitad de frase (giro del rival)"
  }
 ]
