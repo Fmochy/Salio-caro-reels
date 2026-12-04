@@ -1,0 +1,20 @@
+[
+ {
+  "file": "File:Wolfsburg Volkswagen Plant.jpg",
+  "dest": "wolfsburg.jpg",
+  "author": "Jorge Franganillo",
+  "license": "CC BY 4.0"
+ },
+ {
+  "file": "File:Frankfurt Stock Exchange (Ank Kumar) 01.jpg",
+  "dest": "frankfurt.jpg",
+  "author": "Ank Kumar",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "file": "File:WendelinRuthWiedeking.jpg",
+  "dest": "wiedeking.jpg",
+  "author": "Rolf Kickuth",
+  "license": "CC BY-SA 4.0"
+ }
+]

@@ -1,0 +1,282 @@
+{
+ "formato": "terminal",
+ "slug": "manana-volkswagen-2008",
+ "company": "Volkswagen (Porsche, 2008)",
+ "tipo": "historia",
+ "hook_formula": "23 La estadística",
+ "hook": {
+  "top": "Volkswagen, octubre 2008",
+  "big": "+348 %",
+  "bottom": "en solo dos días",
+  "color": "green",
+  "photo": "img/wolfsburg.jpg"
+ },
+ "portada": {
+  "titulo": "Volkswagen superó a Exxon un día",
+  "big": "+348 %",
+  "sub": "en solo dos días",
+  "photo": "img/wiedeking.jpg",
+  "color": "green",
+  "tag": "HISTORIA"
+ },
+ "ticker": [
+  [
+   "VW 28-OCT-2008",
+   81.7
+  ],
+  [
+   "VW 27-OCT",
+   146.6
+  ],
+  [
+   "DAX",
+   11.3
+  ],
+  [
+   "DOW",
+   10.9
+  ],
+  [
+   "S&P 500",
+   10.8
+  ],
+  [
+   "NASDAQ",
+   9.5
+  ]
+ ],
+ "series": {
+  "vow": {
+   "name": "Volkswagen (VOW)",
+   "sub": "jul-oct 2008 · cierre diario",
+   "pre": "€",
+   "close": [
+    180.57,
+    178.38,
+    179.0,
+    175.68,
+    175.7,
+    172.85,
+    172.19,
+    169.94,
+    168.65,
+    170.25,
+    174.23,
+    187.9,
+    187.4,
+    189.01,
+    190.91,
+    196.02,
+    209.55,
+    203.78,
+    206.09,
+    208.35,
+    210.1,
+    208.35,
+    204.76,
+    196.46,
+    192.5,
+    198.3,
+    197.57,
+    196.7,
+    200.54,
+    204.4,
+    210.19,
+    205.15,
+    207.0,
+    205.64,
+    204.27,
+    202.6,
+    201.65,
+    200.06,
+    203.64,
+    202.04,
+    205.28,
+    203.05,
+    205.04,
+    204.0,
+    205.5,
+    208.01,
+    205.61,
+    200.79,
+    197.0,
+    202.12,
+    202.21,
+    205.16,
+    212.16,
+    212.85,
+    207.0,
+    226.5,
+    240.18,
+    304.0,
+    262.0,
+    282.0,
+    268.0,
+    252.34,
+    255.05,
+    257.79,
+    276.62,
+    278.01,
+    274.33,
+    263.0,
+    277.8,
+    292.35,
+    287.0,
+    294.25,
+    296.87,
+    342.0,
+    353.06,
+    352.1,
+    390.93,
+    398.84,
+    358.0,
+    277.09,
+    242.75,
+    243.0,
+    229.0,
+    210.85,
+    520.0,
+    945.0
+   ],
+   "labels": [
+    [
+     0,
+     "jul"
+    ],
+    [
+     23,
+     "ago"
+    ],
+    [
+     44,
+     "sep"
+    ],
+    [
+     66,
+     "oct"
+    ]
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "En octubre de dos mil ocho, Volkswagen subió un trescientos cuarenta y ocho por ciento en dos días.",
+   "show": "En octubre de 2008, Volkswagen subió un 348 % en dos días.",
+   "v": {
+    "type": "titular",
+    "photo": "img/wolfsburg.jpg",
+    "heads": [
+     {
+      "tag": "28 OCT 2008",
+      "text": "Volkswagen se dispara un 348 %"
+     },
+     {
+      "tag": "HISTORIA",
+      "text": "Más valiosa que Exxon por un día"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Qué pasó? Porsche desveló que ya controlaba casi tres de cada cuatro acciones.",
+   "show": "¿Qué pasó? Porsche desveló que ya controlaba casi 3 de cada 4 acciones.",
+   "v": {
+    "type": "cifra",
+    "value": 74.1,
+    "dec": 1,
+    "suffix": " %",
+    "label": "de VW, en acciones y opciones",
+    "color": "amber",
+    "photo": "img/wiedeking.jpg",
+    "name": "Wendelin Wiedeking · CEO de Porsche"
+   }
+  },
+  {
+   "say": "Con otro veinte por ciento en manos de Baja Sajonia, casi no quedaban acciones libres.",
+   "show": "Con otro 20 % en manos de Baja Sajonia, casi no quedaban acciones libres.",
+   "v": {
+    "type": "barras",
+    "titulo": "Quién tenía Volkswagen (oct 2008)",
+    "items": [
+     [
+      "Porsche",
+      74.1,
+      "74,1 %",
+      "amber"
+     ],
+     [
+      "Baja Sajonia",
+      20,
+      "20 %",
+      "dim"
+     ],
+     [
+      "Resto",
+      5.9,
+      "menos del 6 %",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Y los que apostaban a la baja tuvieron que comprar a cualquier precio: de doscientos once euros a novecientos cuarenta y cinco.",
+   "show": "Y los que apostaban a la baja tuvieron que comprar a cualquier precio: de 211 € a 945 €.",
+   "v": {
+    "type": "grafica",
+    "serie": "vow",
+    "titulo": "Volkswagen (VOW)",
+    "draw": 0.6
+   }
+  },
+  {
+   "say": "Al día siguiente, Porsche soltó acciones y se dejó casi la mitad.",
+   "show": "Al día siguiente, Porsche soltó acciones y se dejó casi la mitad.",
+   "v": {
+    "type": "titular",
+    "photo": "img/frankfurt.jpg",
+    "heads": [
+     {
+      "tag": "29 OCT 2008",
+      "text": "VW se deja casi la mitad"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La gran pregunta: ¿podría volver a pasar algo así?",
+   "show": "La gran pregunta: ¿podría volver a pasar algo así?",
+   "v": {
+    "type": "titular",
+    "photo": "img/wolfsburg.jpg",
+    "heads": [
+     {
+      "tag": "LA GRAN PREGUNTA",
+      "text": "¿Podría volver a pasar?"
+     }
+    ],
+    "texto": "No es recomendación de inversión"
+   }
+  }
+ ],
+ "caption": "Volkswagen y el short squeeze de 2008: su acción subió un 348 % en dos días y fue la empresa más valiosa del mundo 📈\n\n👉 El domingo 26 de octubre de 2008, en plena crisis financiera, Porsche desveló que controlaba el 74,1 % de Volkswagen: 42,6 % en acciones y 31,5 % en opciones\n👉 Con el 20 % en manos del estado de Baja Sajonia, apenas quedaban acciones libres y los fondos que apostaban a la baja (en corto) tuvieron que comprar a cualquier precio\n👉 La acción pasó de 210,85 € (viernes 24) a 520 € el lunes (+146,6 %) y a 945 € el martes 28, con un máximo de 1.005 €. Durante unas horas valió más que Exxon. Al día siguiente, Porsche liberó acciones y se dejó casi la mitad\n\n¿Crees que algo así podría volver a pasar? Te leo en comentarios 👇\n\nSíguenos para entender la bolsa cada día, dale a like y guárdalo 📌\nInformación divulgativa. No es recomendación de inversión.\n\n#bolsa #inversion #volkswagen #porsche #shortsqueeze",
+ "alt": "Reel sobre el short squeeze de Volkswagen en octubre de 2008: tras desvelar Porsche que controlaba el 74,1 % de VW, su acción subió un 348 % en dos días, de 210,85 a 945 euros, y fue la empresa más valiosa del mundo. Historia de la bolsa explicada.",
+ "sources": [
+  "https://finance.yahoo.com/quote/VOW.DE/history/ (cierres; el del 28-oct-2008 en Yahoo es erróneo (500): se usa 945 € de Reuters/GoAuto y DF)",
+  "https://goauto.com.au/amp/volkswagen/volkswagen-share-frenzy/2008-11-04/24951.html",
+  "https://www.df.cl/empresas/volkswagen-se-desploma-43-en-bolsa",
+  "https://www.df.cl/empresas/volkswagen-se-convierte-en-la-mayor-empresa-del-mundo",
+  "https://www.autofacil.es/volkswagen-vale-mas-que-todo-el-ibex35/",
+  "https://www.porsche-se.com/en/media/press-releases/detail/porsche-heads-for-domination-agreement-1",
+  "https://www.bloomberg.com/news/articles/2008-10-28/volkswagen-overtakes-exxon-as-most-valuable-company-update2",
+  "https://www.nbcnews.com/news/amp/wbna27417610",
+  "https://capital.com/en-gb/analysis/volkswagen-short-squeeze-vow-interest-position",
+  "https://reuters.screenocean.com/record/258740",
+  "https://www.deutsche-boerse.com/dbg-en/investor-relations/announcements-and-services/press-releases/Deutsche-B-rse-Extraordinarily-Adjusts-DAX-Weightings-438008",
+  "https://finance.yahoo.com/quote/%5EGDAXI/history/",
+  "https://finance.yahoo.com/quote/%5EDJI/history/",
+  "https://aswathdamodaran.blogspot.com/2008/10/another-strange-incident-in-market-full.html",
+  "https://marginalrevolution.com/marginalrevolution/2008/10/porsche-and-vol.html",
+  "https://corpgov.law.harvard.edu/2021/09/15/market-efficiency-and-limits-to-arbitrage-evidence-from-the-volkswagen-short-squeeze/"
+ ]
+}
