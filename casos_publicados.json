@@ -630,5 +630,15 @@
   "slug": "2026-12-04-manana-volkswagen-2008",
   "gancho": "En octubre de 2008, Volkswagen subió un 348 % en dos días.",
   "formula": "23 La estadística"
+ },
+ {
+  "fecha": "2026-12-04",
+  "empresa": "Nvidia (OpenAI y retraso del 10-Q)",
+  "caso": "4-dic-2026 a media sesión (11:10 ET): Nvidia -8,3 % (138 $) tras el informe del WSJ de que OpenAI va casi un 20 % por debajo de su objetivo de ingresos del 4T (unos 50.000 M$ anualizados) y la noticia de Semafor de que Nvidia retrasará su 10-Q (plazo: hoy); AMD -9,2 %, Broadcom -8,3 %, Arm -10,6 %, CoreWeave -11,7 %, Nasdaq -2,3 %; Nvidia -42 % desde su máximo de cierre de 239,24 $ (6-oct) (actualidad, 19:30)",
+  "formato": "reel",
+  "franja": "19:30",
+  "slug": "2026-12-04-nvidia-openai-chips",
+  "gancho": "Nvidia se hunde hoy un 8 % a media sesión, y arrastra a todos los chips.",
+  "formula": "23 La estadística"
  }
 ]

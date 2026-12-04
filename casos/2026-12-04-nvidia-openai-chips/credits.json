@@ -1,0 +1,26 @@
+[
+ {
+  "file": "File:Sam Altman CropEdit James Tamim.jpg",
+  "dest": "altman.jpg",
+  "author": "TechCrunch",
+  "license": "CC BY 2.0"
+ },
+ {
+  "file": "File:NASA Mars Perseverance on Nasdaq MarketSite (NHQ202102180118).jpg",
+  "dest": "nasdaq.jpg",
+  "author": "NASA/Emma Howells",
+  "license": "Public domain"
+ },
+ {
+  "file": "File:NVIDIA Headquarters.jpg",
+  "dest": "nvidia.jpg",
+  "author": "Coolcaesar",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "file": "File:Jensen huang stanford 2026-04-30 010.jpg",
+  "dest": "huang.jpg",
+  "author": "Anderseidesvik",
+  "license": "CC BY-SA 4.0"
+ }
+]

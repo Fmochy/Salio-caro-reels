@@ -1,0 +1,339 @@
+{
+ "formato": "terminal",
+ "slug": "nvidia-openai-chips",
+ "company": "Nvidia",
+ "tipo": "actualidad",
+ "hook_formula": "23 La estadística",
+ "hook": {
+  "top": "Nvidia se hunde hoy",
+  "big": "-8 %",
+  "bottom": "y arrastra a los chips",
+  "color": "red",
+  "photo": "img/huang.jpg"
+ },
+ "portada": {
+  "titulo": "Nvidia y los chips de IA se hunden hoy",
+  "big": "-8 %",
+  "sub": "a media sesión, por OpenAI",
+  "photo": "img/huang.jpg",
+  "color": "red",
+  "tag": "HOY EN BOLSA"
+ },
+ "ticker": [
+  [
+   "NVDA",
+   -8.3
+  ],
+  [
+   "AMD",
+   -9.2
+  ],
+  [
+   "AVGO",
+   -8.3
+  ],
+  [
+   "ARM",
+   -10.6
+  ],
+  [
+   "CRWV",
+   -11.7
+  ],
+  [
+   "NASDAQ",
+   -2.3
+  ],
+  [
+   "S&P 500",
+   -1.2
+  ],
+  [
+   "DOW",
+   -0.1
+  ]
+ ],
+ "series": {
+  "nvda": {
+   "name": "Nvidia (NVDA)",
+   "sub": "6 meses · diario",
+   "pre": "$",
+   "close": [
+    218.66,
+    205.1,
+    208.64,
+    208.19,
+    200.42,
+    204.87,
+    205.19,
+    212.45,
+    207.41,
+    204.65,
+    210.69,
+    208.65,
+    200.04,
+    199.0,
+    195.74,
+    192.53,
+    194.97,
+    200.09,
+    197.58,
+    194.83,
+    195.55,
+    196.93,
+    204.12,
+    202.78,
+    210.96,
+    203.53,
+    211.8,
+    212.5,
+    207.4,
+    202.81,
+    203.28,
+    207.29,
+    212.06,
+    208.76,
+    206.84,
+    196.51,
+    197.01,
+    190.01,
+    195.04,
+    200.75,
+    206.64,
+    211.94,
+    219.22,
+    218.99,
+    223.96,
+    217.55,
+    217.5,
+    224.09,
+    225.3,
+    225.16,
+    225.01,
+    219.74,
+    217.56,
+    216.85,
+    214.72,
+    208.48,
+    213.05,
+    209.66,
+    227.98,
+    217.55,
+    220.78,
+    217.44,
+    224.41,
+    228.45,
+    230.36,
+    225.73,
+    223.67,
+    218.36,
+    218.29,
+    210.96,
+    212.17,
+    213.9,
+    219.34,
+    222.27,
+    227.38,
+    228.87,
+    225.51,
+    224.58,
+    225.07,
+    228.86,
+    227.21,
+    228.38,
+    230.86,
+    233.95,
+    238.9,
+    239.24,
+    237.47,
+    230.48,
+    229.28,
+    226.32,
+    228.52,
+    221.3,
+    217.23,
+    214.13,
+    217.09,
+    216.47,
+    221.97,
+    212.21,
+    210.96,
+    216.0,
+    217.94,
+    215.38,
+    213.66,
+    204.64,
+    202.06,
+    206.69,
+    200.13,
+    181.6,
+    186.64,
+    178.67,
+    168.89,
+    173.73,
+    166.19,
+    162.85,
+    156.14,
+    155.46,
+    150.96,
+    145.98,
+    125.53,
+    165.05,
+    155.38,
+    149.3,
+    150.49,
+    152.55,
+    156.67,
+    151.72,
+    150.57,
+    138.0
+   ],
+   "labels": [
+    [
+     0,
+     "jun"
+    ],
+    [
+     18,
+     "jul"
+    ],
+    [
+     40,
+     "ago"
+    ],
+    [
+     61,
+     "sep"
+    ],
+    [
+     82,
+     "oct"
+    ],
+    [
+     104,
+     "nov"
+    ],
+    [
+     124,
+     "dic"
+    ]
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "Nvidia se hunde hoy un ocho por ciento a media sesión, y arrastra a todos los chips.",
+   "show": "Nvidia se hunde hoy un 8 % a media sesión, y arrastra a todos los chips.",
+   "v": {
+    "type": "titular",
+    "photo": "img/nvidia.jpg",
+    "heads": [
+     {
+      "tag": "EN DIRECTO",
+      "text": "Nvidia se desploma en bolsa"
+     },
+     {
+      "tag": "A MEDIA SESIÓN",
+      "text": "Cae un 8 % y arrastra los chips"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Primer golpe: según el Wall Street Journal, OpenAI ingresa casi un veinte por ciento menos de lo que esperaba.",
+   "show": "Primer golpe: según el Wall Street Journal, OpenAI ingresa casi un 20 % menos de lo que esperaba.",
+   "v": {
+    "type": "cifra",
+    "value": 20,
+    "dec": 0,
+    "prefix": "-",
+    "suffix": " %",
+    "label": "ingresos de OpenAI frente a su objetivo",
+    "color": "red",
+    "photo": "img/altman.jpg",
+    "name": "Sam Altman · OpenAI"
+   }
+  },
+  {
+   "say": "Segundo golpe: Nvidia tenía hasta hoy para presentar su informe trimestral, y se espera que lo retrase.",
+   "show": "Segundo golpe: Nvidia tenía hasta hoy para presentar su informe trimestral, y se espera que lo retrase.",
+   "v": {
+    "type": "titular",
+    "photo": "img/huang.jpg",
+    "heads": [
+     {
+      "tag": "SEGÚN SEMAFOR",
+      "text": "Nvidia retrasaría su informe trimestral"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Mira la gráfica: desde su máximo de octubre, Nvidia ya cae más de un cuarenta por ciento.",
+   "show": "Mira la gráfica: desde su máximo de octubre, Nvidia ya cae más de un 40 %.",
+   "v": {
+    "type": "grafica",
+    "serie": "nvda",
+    "titulo": "Nvidia (NVDA)",
+    "draw": 0.65,
+    "marca": {
+     "dias": 42,
+     "texto": "-42 %"
+    }
+   }
+  },
+  {
+   "say": "Y no está sola: AMD y Broadcom caen más de un ocho por ciento, y Arm, un diez.",
+   "show": "Y no está sola: AMD y Broadcom caen más de un 8 %, y Arm, un 10 %.",
+   "v": {
+    "type": "barras",
+    "titulo": "Chips hoy, a media sesión",
+    "items": [
+     [
+      "Arm",
+      10.6,
+      "-10,6 %",
+      "red"
+     ],
+     [
+      "AMD",
+      9.2,
+      "-9,2 %",
+      "red"
+     ],
+     [
+      "Broadcom",
+      8.3,
+      "-8,3 %",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "La gran pregunta: ¿se está enfriando la fiebre de la inteligencia artificial?",
+   "show": "La gran pregunta: ¿se está enfriando la fiebre de la inteligencia artificial?",
+   "v": {
+    "type": "titular",
+    "photo": "img/nasdaq.jpg",
+    "heads": [
+     {
+      "tag": "LA GRAN PREGUNTA",
+      "text": "¿Se enfría la fiebre de la IA?"
+     }
+    ],
+    "texto": "No es recomendación de inversión"
+   }
+  }
+ ],
+ "caption": "Nvidia se hunde en bolsa hoy: cae un 8 % a media sesión y arrastra a los chips de IA 📉\n\n👉 Según el Wall Street Journal, OpenAI terminó noviembre con unos ingresos anualizados de unos 50.000 millones de dólares, casi un 20 % por debajo de su objetivo interno para el trimestre\n👉 Según Semafor, Nvidia, que tenía hasta hoy para presentar su informe trimestral (10-Q) al regulador, espera retrasarlo\n👉 A media sesión, Nvidia cae un 8 %, AMD y Broadcom un 8-9 % y Arm un 10 %, y el Nasdaq pierde más de un 2 %. Desde su máximo de octubre (239,24 $), Nvidia ya cae más de un 40 %\n\nDatos provisionales: Wall Street sigue abierta a la hora de hacer este vídeo.\n\n¿Crees que la fiebre de la inteligencia artificial se está enfriando? Te leo en comentarios 👇\n\nSigue a @cerro.en.rojo: un crac de la bolsa cada día\nInformación divulgativa. No es recomendación de inversión.\n\n#bolsa #wallstreet #nvidia #openai #nasdaq",
+ "alt": "Reel sobre la caída de Nvidia en bolsa hoy: cae un 8 % a media sesión tras el informe del Wall Street Journal sobre los ingresos de OpenAI y el retraso de su informe trimestral, y arrastra a AMD, Broadcom y Arm. Bolsa explicada.",
+ "sources": [
+  "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+  "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026",
+  "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502",
+  "https://www.tipranks.com/news/u-s-tech-stocks-fall-amid-nvidia-turmoil-and-report-on-openais-q4-revenue-weakness",
+  "https://parameter.io/nvidia-nvda-stock-falls-7-as-report-says-10-q-filing-will-miss-deadline/",
+  "https://finance.yahoo.com/quote/NVDA/history (cotizaciones 11:10 ET)"
+ ]
+}
