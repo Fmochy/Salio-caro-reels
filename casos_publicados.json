@@ -650,5 +650,14 @@
   "slug": "2026-12-05-manana-facebook-opv-2012",
   "gancho": "Facebook salió a bolsa a 38 dólares, y en menos de 4 meses valía la mitad.",
   "formula": "25 El resultado ajeno"
+ },
+ {
+  "fecha": "2026-12-05",
+  "empresa": "Bolsa de China (Shanghái 2015)",
+  "caso": "12-jun-2015: el índice de Shanghái cierra en 5.166,35 tras subir un 150 % en un año (inversores minoristas y crédito); a principios de julio unas 1.400 empresas, más de la mitad, suspenden su cotización; 24-ago Lunes Negro: Shanghái -8,49 % (3.209,91), Ibex 35 -5,01 % (peor día desde 2012), Dow -3,57 % tras llegar a perder más de 1.000 puntos al abrir; 26-ago cierra en 2.927,29 (-43,3 % desde el máximo) (fin de semana, 19:30)",
+  "formato": "reel",
+  "slug": "shanghai-crac-2015",
+  "gancho": "En 2015 la bolsa china se hundió un 43 % en solo dos meses y medio.",
+  "formula": "26 El superlativo"
  }
 ]
