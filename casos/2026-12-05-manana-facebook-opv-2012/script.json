@@ -1,0 +1,274 @@
+{
+ "formato": "terminal",
+ "slug": "manana-facebook-opv-2012",
+ "company": "Facebook (OPV 2012)",
+ "tipo": "historia",
+ "hook_formula": "25 El resultado ajeno",
+ "hook": {
+  "top": "Facebook salió a bolsa",
+  "big": "-53 %",
+  "bottom": "en menos de cuatro meses",
+  "color": "red",
+  "photo": "img/zuckerberg.jpg"
+ },
+ "portada": {
+  "titulo": "Facebook se hundió en bolsa",
+  "big": "-53 %",
+  "sub": "en menos de cuatro meses",
+  "photo": "img/zuckerberg.jpg",
+  "color": "red",
+  "tag": "HISTORIA"
+ },
+ "ticker": [
+  [
+   "FB 18-MAY-2012",
+   0.6
+  ],
+  [
+   "NASDAQ",
+   -1.2
+  ],
+  [
+   "S&P 500",
+   -0.7
+  ],
+  [
+   "DOW",
+   -0.6
+  ],
+  [
+   "FB 4-SEP-2012",
+   -53.3
+  ]
+ ],
+ "series": {
+  "fb": {
+   "name": "Facebook (FB)",
+   "sub": "may-sep 2012 · cierre diario",
+   "pre": "$",
+   "close": [
+    38.23,
+    34.03,
+    31.0,
+    32.0,
+    33.03,
+    31.91,
+    28.84,
+    28.19,
+    29.6,
+    27.72,
+    26.9,
+    25.87,
+    26.81,
+    26.31,
+    27.1,
+    27.01,
+    27.4,
+    27.27,
+    28.29,
+    30.01,
+    31.41,
+    31.91,
+    31.6,
+    31.84,
+    33.05,
+    32.06,
+    33.1,
+    32.23,
+    31.36,
+    31.1,
+    30.77,
+    31.2,
+    31.47,
+    31.73,
+    32.17,
+    31.47,
+    30.97,
+    30.81,
+    30.72,
+    28.25,
+    28.09,
+    29.11,
+    29.0,
+    28.76,
+    28.75,
+    28.45,
+    29.34,
+    26.85,
+    23.71,
+    23.15,
+    21.71,
+    20.88,
+    20.04,
+    21.09,
+    21.92,
+    20.72,
+    20.72,
+    21.01,
+    21.81,
+    21.6,
+    20.38,
+    21.2,
+    19.87,
+    19.05,
+    20.01,
+    19.16,
+    19.44,
+    19.44,
+    19.41,
+    19.15,
+    19.34,
+    19.1,
+    19.09,
+    18.06,
+    17.73
+   ],
+   "labels": [
+    [
+     0,
+     "may"
+    ],
+    [
+     9,
+     "jun"
+    ],
+    [
+     30,
+     "jul"
+    ],
+    [
+     51,
+     "ago"
+    ],
+    [
+     74,
+     "sep"
+    ]
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "Facebook salió a bolsa a treinta y ocho dólares, y en menos de cuatro meses valía la mitad.",
+   "show": "Facebook salió a bolsa a 38 dólares, y en menos de 4 meses valía la mitad.",
+   "v": {
+    "type": "titular",
+    "photo": "img/hq_c.jpg",
+    "heads": [
+     {
+      "tag": "HISTORIA",
+      "text": "Facebook sale a bolsa a 38 $"
+     },
+     {
+      "tag": "SEP 2012",
+      "text": "Su acción se deja la mitad"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mayo de dos mil doce captó dieciséis mil millones, récord para una tecnológica en Estados Unidos.",
+   "show": "En mayo de 2012 captó 16.000 millones, récord para una tecnológica en Estados Unidos.",
+   "v": {
+    "type": "cifra",
+    "value": 16,
+    "dec": 0,
+    "suffix": " mil M$",
+    "label": "captados en su salida a bolsa",
+    "color": "amber",
+    "photo": "img/zuckerberg.jpg",
+    "name": "Mark Zuckerberg · CEO"
+   }
+  },
+  {
+   "say": "Pero el primer día, un fallo del Nasdaq dejó miles de órdenes atascadas durante horas.",
+   "show": "Pero el primer día, un fallo del Nasdaq dejó miles de órdenes atascadas durante horas.",
+   "v": {
+    "type": "titular",
+    "photo": "img/nasdaq_c.jpg",
+    "heads": [
+     {
+      "tag": "18 MAY 2012",
+      "text": "Fallo en el Nasdaq"
+     },
+     {
+      "tag": "DEBUT",
+      "text": "Más de 30.000 órdenes atascadas"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y mira la gráfica: en septiembre ya cerraba en diecisiete dólares con setenta y tres.",
+   "show": "Y mira la gráfica: en septiembre ya cerraba en 17,73 dólares.",
+   "v": {
+    "type": "grafica",
+    "serie": "fb",
+    "titulo": "Facebook (FB)",
+    "draw": 0.6,
+    "marca": {
+     "dias": 74,
+     "texto": "-53,6 %"
+    }
+   }
+  },
+  {
+   "say": "¿Sabes cuánto tardó en volver a los treinta y ocho? Más de un año, hasta agosto de dos mil trece.",
+   "show": "¿Sabes cuánto tardó en volver a los 38? Más de un año, hasta agosto de 2013.",
+   "v": {
+    "type": "barras",
+    "titulo": "Acción de Facebook (cierre)",
+    "items": [
+     [
+      "OPV · may 2012",
+      38,
+      "38,00 $",
+      "dim"
+     ],
+     [
+      "Mínimo · sep 2012",
+      17.73,
+      "17,73 $",
+      "red"
+     ],
+     [
+      "Vuelta · ago 2013",
+      38.05,
+      "38,05 $",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "La gran pregunta: ¿tú habrías aguantado la caída?",
+   "show": "La gran pregunta: ¿tú habrías aguantado la caída?",
+   "v": {
+    "type": "titular",
+    "photo": "img/zuckerberg.jpg",
+    "heads": [
+     {
+      "tag": "LA GRAN PREGUNTA",
+      "text": "¿Habrías aguantado la caída?"
+     }
+    ],
+    "texto": "No es recomendación de inversión"
+   }
+  }
+ ],
+ "caption": "Salida a bolsa de Facebook: salió a 38 dólares en 2012 y en menos de cuatro meses su acción se hundió un 53 % 📉\n\n👉 El 18 de mayo de 2012 Facebook salió a bolsa en el Nasdaq a 38 $ por acción y captó unos 16.000 millones de dólares, la mayor salida a bolsa de una tecnológica en EE. UU.\n👉 El debut fue un caos: un fallo del Nasdaq dejó más de 30.000 órdenes atascadas durante horas y la acción cerró en 38,23 $, casi plana. La SEC multó después al Nasdaq con 10 millones de dólares\n👉 El 4 de septiembre de 2012 cerró en 17,73 $, un 53 % por debajo del precio de salida, y no volvió a cerrar por encima de 38 $ hasta el 2 de agosto de 2013 (38,05 $)\n\n¿Tú habrías aguantado la caída o habrías vendido? Te leo en comentarios.\n\nSíguenos para entender la bolsa cada día, dale a like y guárdalo 📌\n\nInformación divulgativa. No es recomendación de inversión.\n\n#bolsa #wallstreet #facebook #nasdaq #historiadelabolsa",
+ "alt": "Reel sobre la salida a bolsa de Facebook en 2012: salió a 38 dólares, captó 16.000 millones, sufrió un fallo del Nasdaq en su debut y en septiembre cerró en 17,73 dólares, un 53 % menos. Historia de la bolsa explicada.",
+ "sources": [
+  "https://finance.yahoo.com/quote/META/history/ (cierres diarios)",
+  "https://about.fb.com/news/2012/05/facebook-announces-pricing-of-initial-public-offering/",
+  "https://www.npr.org/sections/thetwo-way/2012/05/18/152984841/like-it-or-not-its-facebooks-day-on-wall-street",
+  "https://www.history.com/this-day-in-history/may-18/facebook-raises-16-billion-in-largest-tech-ipo-in-u-s-history",
+  "https://www.csmonitor.com/Business/Latest-News-Wires/2012/0518/Facebook-debut-doesn-t-buoy-stocks-Dow-down-73",
+  "https://m.washingtontimes.com/news/2012/sep/4/facebook-moves-up-lockup-expiration-for-employees/",
+  "https://techcrunch.com/2012/09/04/when-should-you-buy-facebook-stock/amp/",
+  "https://www.sec.gov/news/press/2013/2013-95.htm",
+  "https://www.npr.org/sections/thetwo-way/2013/05/29/187065893/nasdaq-agrees-to-10m-penalty-for-handling-of-facebook-ipo",
+  "https://phys.org/news/2013-08-facebook-soaring-stock-ipo-price.html",
+  "https://www.cbsnews.com/news/facebook-soaring-stock-closes-above-38-ipo-price"
+ ]
+}

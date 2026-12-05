@@ -640,5 +640,15 @@
   "slug": "2026-12-04-nvidia-openai-chips",
   "gancho": "Nvidia se hunde hoy un 8 % a media sesión, y arrastra a todos los chips.",
   "formula": "23 La estadística"
+ },
+ {
+  "fecha": "2026-12-05",
+  "empresa": "Facebook (OPV 2012)",
+  "caso": "18-may-2012: Facebook sale a bolsa en el Nasdaq a 38 $ y capta unos 16.000 M$ (récord tecnológico en EE. UU.); un fallo del Nasdaq deja más de 30.000 órdenes atascadas y cierra en 38,23 $ (SEC multa al Nasdaq con 10 M$); 4-sep-2012 cierra en 17,73 $ (-53 %); no vuelve a cerrar por encima de 38 $ hasta el 2-ago-2013 (38,05 $)",
+  "formato": "reel",
+  "franja": "11:30",
+  "slug": "2026-12-05-manana-facebook-opv-2012",
+  "gancho": "Facebook salió a bolsa a 38 dólares, y en menos de 4 meses valía la mitad.",
+  "formula": "25 El resultado ajeno"
  }
 ]

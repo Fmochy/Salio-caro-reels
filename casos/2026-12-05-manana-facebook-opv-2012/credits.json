@@ -1,0 +1,20 @@
+[
+ {
+  "file": "File:Mark Zuckerberg TechCrunch 2012.jpg",
+  "dest": "zuckerberg.jpg",
+  "author": "TechCrunch",
+  "license": "CC BY 2.0"
+ },
+ {
+  "file": "File:Facebook Headquarters 1 Hacker Way Menlo Park.jpg",
+  "dest": "hq.jpg",
+  "author": "LPS.1",
+  "license": "CC0"
+ },
+ {
+  "file": "File:NASA Mars Perseverance on Nasdaq MarketSite (NHQ202102180118).jpg",
+  "dest": "nasdaq.jpg",
+  "author": "NASA/Emma Howells",
+  "license": "Public domain"
+ }
+]
