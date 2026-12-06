@@ -659,5 +659,15 @@
   "slug": "shanghai-crac-2015",
   "gancho": "En 2015 la bolsa china se hundió un 43 % en solo dos meses y medio.",
   "formula": "26 El superlativo"
+ },
+ {
+  "fecha": "2026-12-06",
+  "empresa": "Société Générale (Kerviel, 2008)",
+  "caso": "Ene-2008: el trader Jérôme Kerviel acumula apuestas ocultas de unos 50.000 M€ (Société Générale valía 35.900 M€ en bolsa); el banco las deshace del 21 al 23-ene en plena caída (21-ene: Ibex 35 -7,54 %, a 12.625,8, mayor caída de su historia hasta entonces; DAX -7,2 %, CAC -6,8 %) y pierde 4.900 M€; Kerviel condenado (firme en 2014) y en 2016 Versalles fija su indemnización en 1 M€",
+  "formato": "reel",
+  "franja": "11:30",
+  "slug": "2026-12-06-manana-kerviel-socgen",
+  "gancho": "Un empleado de banco apostó 50.000 millones de euros, más de lo que valía su propio banco.",
+  "formula": "25 El resultado ajeno"
  }
 ]

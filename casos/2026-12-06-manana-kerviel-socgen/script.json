@@ -1,0 +1,246 @@
+{
+ "formato": "terminal",
+ "slug": "manana-kerviel-socgen",
+ "company": "Société Générale (Kerviel, 2008)",
+ "tipo": "historia",
+ "hook_formula": "25 El resultado ajeno",
+ "hook": {
+  "top": "Un empleado de banco apostó",
+  "big": "50.000 M€",
+  "bottom": "más de lo que valía su banco",
+  "color": "red",
+  "photo": "img/kerviel_c.jpg"
+ },
+ "portada": {
+  "titulo": "La apuesta secreta de Kerviel",
+  "big": "-4.900 M€",
+  "sub": "Société Générale · enero 2008",
+  "photo": "img/kerviel_c.jpg",
+  "color": "red",
+  "tag": "HISTORIA"
+ },
+ "ticker": [
+  [
+   "IBEX 21-ENE-2008",
+   -7.54
+  ],
+  [
+   "EURO STOXX 50",
+   -7.31
+  ],
+  [
+   "DAX",
+   -7.16
+  ],
+  [
+   "CAC 40",
+   -6.83
+  ],
+  [
+   "FTSE 100",
+   -5.48
+  ],
+  [
+   "SANTANDER",
+   -9.0
+  ],
+  [
+   "BBVA",
+   -6.97
+  ],
+  [
+   "SOCGEN",
+   -8.0
+  ]
+ ],
+ "series": {
+  "ibex": {
+   "name": "Ibex 35",
+   "sub": "nov 2007 - ene 2008 · cierre diario",
+   "pre": "",
+   "close": [
+    15759.6,
+    15823.7,
+    15825.9,
+    15895.4,
+    15841.9,
+    15945.7,
+    15731.2,
+    15774.7,
+    15814.8,
+    15808.9,
+    15725.8,
+    15769.0,
+    15539.3,
+    15700.0,
+    15364.5,
+    15317.1,
+    15392.2,
+    15330.2,
+    15315.6,
+    15566.5,
+    15656.6,
+    15759.9,
+    15735.0,
+    15708.2,
+    15802.2,
+    15695.9,
+    15819.6,
+    15832.7,
+    15890.5,
+    15860.0,
+    15499.2,
+    15575.7,
+    15318.5,
+    15282.1,
+    15177.1,
+    15140.2,
+    15289.3,
+    15256.2,
+    15182.3,
+    15002.5,
+    14856.5,
+    14602.3,
+    14667.0,
+    14670.5,
+    14603.5,
+    14524.0,
+    14458.0,
+    14431.9,
+    13945.2,
+    13817.1,
+    13775.6,
+    13655.4,
+    12625.8
+   ],
+   "labels": [
+    [
+     0,
+     "nov 07"
+    ],
+    [
+     22,
+     "dic 07"
+    ],
+    [
+     39,
+     "ene 08"
+    ]
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "Un empleado de banco apostó cincuenta mil millones de euros, más de lo que valía su propio banco.",
+   "show": "Un empleado de banco apostó 50.000 millones de euros, más de lo que valía su propio banco.",
+   "v": {
+    "type": "titular",
+    "photo": "img/socgen.jpg",
+    "heads": [
+     {
+      "tag": "HISTORIA",
+      "text": "Un trader apuesta 50.000 M€"
+     },
+     {
+      "tag": "ENERO 2008",
+      "text": "Más de lo que vale su banco"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se llamaba Jérôme Kerviel, y su banco, Société Générale, valía en bolsa unos treinta y seis mil millones.",
+   "show": "Se llamaba Jérôme Kerviel, y su banco, Société Générale, valía en bolsa unos 36.000 millones.",
+   "v": {
+    "type": "barras",
+    "titulo": "Enero de 2008",
+    "items": [
+     [
+      "Apuestas de Kerviel",
+      50,
+      "50.000 M€",
+      "red"
+     ],
+     [
+      "Valor de Société Générale",
+      35.9,
+      "35.900 M€",
+      "dim"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "El banco lo descubre y lo vende todo en plena tormenta: ese lunes, el Ibex se hunde un siete coma cinco por ciento.",
+   "show": "El banco lo descubre y lo vende todo en plena tormenta: ese lunes, el Ibex se hunde un 7,5 %.",
+   "v": {
+    "type": "grafica",
+    "serie": "ibex",
+    "titulo": "Ibex 35",
+    "draw": 0.6,
+    "marca": {
+     "dias": 1,
+     "texto": "-7,54 %"
+    }
+   }
+  },
+  {
+   "say": "¿Sabes cuánto perdió el banco? Cuatro mil novecientos millones de euros.",
+   "show": "¿Sabes cuánto perdió el banco? 4.900 millones de euros.",
+   "v": {
+    "type": "cifra",
+    "value": 4900,
+    "dec": 0,
+    "prefix": "-",
+    "suffix": " M€",
+    "label": "pérdida de Société Générale",
+    "color": "red",
+    "photo": "img/kerviel_c.jpg",
+    "name": "Jérôme Kerviel · trader"
+   }
+  },
+  {
+   "say": "Kerviel fue condenado, pero el tribunal vio fallos de control en el banco y solo le hizo pagar un millón.",
+   "show": "Kerviel fue condenado, pero el tribunal vio fallos de control en el banco y solo le hizo pagar 1 millón.",
+   "v": {
+    "type": "cifra",
+    "value": 1,
+    "dec": 0,
+    "suffix": " M€",
+    "label": "indemnización fijada en 2016",
+    "color": "amber",
+    "photo": "img/socgen2.jpg",
+    "name": "Société Générale · París"
+   }
+  },
+  {
+   "say": "La gran pregunta: ¿cómo nadie lo vio antes?",
+   "show": "La gran pregunta: ¿cómo nadie lo vio antes?",
+   "v": {
+    "type": "titular",
+    "photo": "img/socgen2.jpg",
+    "heads": [
+     {
+      "tag": "LA GRAN PREGUNTA",
+      "text": "¿Cómo nadie lo vio antes?"
+     }
+    ],
+    "texto": "No es recomendación de inversión"
+   }
+  }
+ ],
+ "caption": "Jérôme Kerviel y Société Générale: el empleado de banco que apostó 50.000 millones de euros, más de lo que valía su propio banco 📉\n\n👉 En enero de 2008 Société Générale descubrió que uno de sus traders, Jérôme Kerviel, había acumulado apuestas ocultas de unos 50.000 millones de euros, cuando todo el banco valía en bolsa unos 35.900 millones\n👉 El banco deshizo esas posiciones entre el 21 y el 23 de enero, en plena tormenta: el lunes 21 el Ibex 35 se hundió un 7,54 %, la mayor caída de su historia hasta entonces, y el banco perdió 4.900 millones de euros\n👉 Kerviel fue condenado a prisión, pero en 2016 un tribunal de Versalles vio fallos de control en el banco y fijó su indemnización en 1 millón de euros. Es uno de los mayores casos de trader descontrolado de la historia de la bolsa\n\n¿Cómo crees que nadie lo vio antes? Te leo en comentarios 👇\n\nSíguenos para entender la bolsa cada día, dale a like y guárdalo 📌\nInformación divulgativa. No es recomendación de inversión.\n\n#bolsa #inversion #kerviel #societegenerale #ibex35",
+ "alt": "Reel sobre el caso Kerviel: en enero de 2008 un trader de Société Générale acumuló apuestas de 50.000 millones de euros, el Ibex 35 se hundió un 7,54 % el 21 de enero y el banco perdió 4.900 millones. Historia de la bolsa explicada.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2008_Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale_trading_loss",
+  "https://www.iese.edu/insight/articles/societe-generale-costly-trade/",
+  "https://www.irishtimes.com/business/socgen-says-trader-bet-more-than-value-of-bank-1.932637",
+  "https://www.societegenerale.com/en/news/newsroom/kerviel-case",
+  "https://www.cnbc.com/2014/03/19/soc-gen-rogue-trader-kerviel-heading-for-jail.html",
+  "https://www.letemps.ch/economie/finance/jerome-kerviel-condamne-rembourser-un-million-deuros-societe-generale-reclamait-49",
+  "https://www.societegenerale.com/en/news/newsroom/societe-generales-position-following-ruling-versailles-court-appeal",
+  "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/9065",
+  "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-reserva-federal-salva-del-desplome-a-los-mercados-europeos-2008-01-23/",
+  "https://finance.yahoo.com/quote/%5EIBEX/history/"
+ ]
+}

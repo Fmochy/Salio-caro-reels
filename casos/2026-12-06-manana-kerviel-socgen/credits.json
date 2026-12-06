@@ -1,0 +1,26 @@
+[
+ {
+  "file": "File:Jérôme Kerviel 2010.jpg",
+  "dest": "kerviel.jpg",
+  "author": "Nicolas Richoffer",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "file": "File:Generale HQ.jpg",
+  "dest": "socgen.jpg",
+  "author": "Tangopaso",
+  "license": "Public domain"
+ },
+ {
+  "file": "File:Société Générale, 29 boulevard Haussmann, Paris 9e.jpg",
+  "dest": "socgen2.jpg",
+  "author": "Celette",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "file": "File:Palacio de la Bolsa de Madrid (España) 01.jpg",
+  "dest": "bolsa.jpg",
+  "author": "Luis García (Zaqarbal)",
+  "license": "CC BY-SA 3.0"
+ }
+]
