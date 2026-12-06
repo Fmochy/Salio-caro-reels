@@ -1,0 +1,237 @@
+{
+ "formato": "terminal",
+ "slug": "flash-crash-2010",
+ "company": "Wall Street (Flash Crash 2010)",
+ "tipo": "historia",
+ "hook_formula": "1 Confesión de coste (cifra brutal delante)",
+ "hook": {
+  "top": "El Dow Jones perdió",
+  "big": "-998 puntos",
+  "bottom": "en solo unos minutos",
+  "color": "red",
+  "photo": "img/parque.jpg"
+ },
+ "portada": {
+  "titulo": "Flash Crash: Wall Street se hunde",
+  "big": "-998 pts",
+  "sub": "Dow Jones · 6 de mayo de 2010",
+  "photo": "img/parque.jpg",
+  "color": "red",
+  "tag": "HISTORIA"
+ },
+ "ticker": [
+  [
+   "DOW 6-MAY-2010",
+   -3.19
+  ],
+  [
+   "S&P 500",
+   -3.24
+  ],
+  [
+   "NASDAQ",
+   -3.44
+  ],
+  [
+   "APPLE",
+   -3.83
+  ],
+  [
+   "ACCENTURE",
+   -2.56
+  ],
+  [
+   "P&G",
+   -2.27
+  ],
+  [
+   "IBEX 35",
+   -2.93
+  ]
+ ],
+ "series": {
+  "dji": {
+   "name": "Dow Jones",
+   "sub": "feb - may 2010 · cierre diario",
+   "pre": "",
+   "close": [
+    10185.53,
+    10296.85,
+    10270.55,
+    10002.18,
+    10012.23,
+    9908.39,
+    10058.64,
+    10038.38,
+    10144.19,
+    10099.14,
+    10268.81,
+    10309.24,
+    10392.9,
+    10402.35,
+    10383.38,
+    10282.41,
+    10374.16,
+    10321.03,
+    10325.26,
+    10403.79,
+    10405.98,
+    10396.76,
+    10444.14,
+    10566.2,
+    10552.52,
+    10564.38,
+    10567.33,
+    10611.84,
+    10624.69,
+    10642.15,
+    10685.98,
+    10733.67,
+    10779.17,
+    10741.98,
+    10785.89,
+    10888.83,
+    10836.15,
+    10841.21,
+    10850.36,
+    10895.86,
+    10907.42,
+    10856.63,
+    10927.07,
+    10973.55,
+    10969.99,
+    10897.52,
+    10927.07,
+    10997.35,
+    11005.97,
+    11019.42,
+    11123.11,
+    11144.57,
+    11018.66,
+    11092.05,
+    11117.06,
+    11124.92,
+    11134.29,
+    11204.28,
+    11205.03,
+    10991.99,
+    11045.27,
+    11167.32,
+    11008.61,
+    11151.83,
+    10926.77,
+    10866.83,
+    10520.32
+   ],
+   "labels": [
+    [
+     0,
+     "feb"
+    ],
+    [
+     19,
+     "mar"
+    ],
+    [
+     42,
+     "abr"
+    ],
+    [
+     63,
+     "may"
+    ]
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "En mayo de dos mil diez, el Dow Jones se hundió casi mil puntos en unos minutos.",
+   "show": "En mayo de 2010, el Dow Jones se hundió casi 1.000 puntos en unos minutos.",
+   "v": {
+    "type": "titular",
+    "photo": "img/parque.jpg",
+    "heads": [
+     {
+      "tag": "6 MAYO 2010",
+      "text": "Wall Street se desploma en minutos"
+     },
+     {
+      "tag": "FLASH CRASH",
+      "text": "El Dow pierde 998 puntos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se esfumó cerca de un billón de dólares, y Accenture llegó a cotizar a un centavo.",
+   "show": "Se esfumó cerca de un billón de dólares, y Accenture llegó a cotizar a un centavo.",
+   "v": {
+    "type": "cifra",
+    "value": 1,
+    "dec": 0,
+    "suffix": " billón $",
+    "label": "de valor esfumado en minutos",
+    "color": "red"
+   }
+  },
+  {
+   "say": "Pero en poco más de media hora recuperó casi todo, y cerró perdiendo un tres coma dos por ciento.",
+   "show": "Pero en poco más de media hora recuperó casi todo, y cerró perdiendo un 3,2 %.",
+   "v": {
+    "type": "grafica",
+    "serie": "dji",
+    "titulo": "Dow Jones",
+    "draw": 0.6,
+    "marca": {
+     "dias": 1,
+     "texto": "-3,2 %"
+    }
+   }
+  },
+  {
+   "say": "¿Y sabes a quién acusaron? A un trader que operaba desde su casa, en Londres.",
+   "show": "¿Y sabes a quién acusaron? A un trader que operaba desde su casa, en Londres.",
+   "v": {
+    "type": "titular",
+    "photo": "img/parque.jpg",
+    "heads": [
+     {
+      "tag": "2015",
+      "text": "Acusado de manipular el mercado"
+     },
+     {
+      "tag": "2016",
+      "text": "Se declara culpable"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La gran pregunta: ¿quién mueve hoy la bolsa, las personas o las máquinas?",
+   "show": "La gran pregunta: ¿quién mueve hoy la bolsa, las personas o las máquinas?",
+   "v": {
+    "type": "titular",
+    "heads": [
+     {
+      "tag": "LA GRAN PREGUNTA",
+      "text": "¿Personas o máquinas?"
+     }
+    ],
+    "texto": "No es recomendación de inversión"
+   }
+  }
+ ],
+ "caption": "Flash Crash de 2010: el Dow Jones se hundió casi 1.000 puntos en minutos y llegó a esfumarse cerca de un billón de dólares 📉\n\n👉 El 6 de mayo de 2010, a partir de las 14:32 de Nueva York, el Dow Jones llegó a caer 998,5 puntos, alrededor de un 9 %, una de las mayores caídas en puntos dentro de una sesión de su historia\n👉 Durante unos minutos acciones como Accenture cotizaron a un centavo, pero en poco más de media hora Wall Street recuperó casi todo y el Dow cerró con un -3,2 % (10.520,32 puntos)\n👉 En 2015 Estados Unidos acusó a Navinder Sarao, un trader que operaba desde su casa en las afueras de Londres, de manipular los futuros del S&P 500 con órdenes falsas; en 2016 se declaró culpable. Es uno de los episodios más raros de la historia de la bolsa y del trading algorítmico\n\n¿Quién crees que mueve hoy la bolsa, las personas o las máquinas? Te leo en comentarios 👇\n\nSíguenos para entender la bolsa cada día, dale a like y guárdalo 📌\nInformación divulgativa. No es recomendación de inversión.\n\n#bolsa #wallstreet #flashcrash #dowjones #trading",
+ "alt": "Reel sobre el Flash Crash de 2010: el 6 de mayo el Dow Jones llegó a caer 998,5 puntos en minutos, se esfumó cerca de un billón de dólares y en media hora recuperó casi todo. Historia de la bolsa explicada.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2010_flash_crash",
+  "https://gazette.com/?p=1229717",
+  "https://www.mprnews.org/story/2010/05/06/wall-street-plunge",
+  "https://fortune.com/2011/02/22/why-we-still-cant-prevent-flash-crashes/",
+  "https://www.vedomosti.ru/finance/articles/2010/05/07/dow_jones_ustanovil_rekord_padeniya",
+  "https://scmp.com/news/world/europe/article/2044789/flash-crash-trader-whose-bogus-deals-helped-wipe-us1trillion",
+  "https://www.justice.gov/archives/opa/pr/futures-trader-pleads-guilty-illegally-manipulating-futures-market-connection-2010-flash",
+  "https://www.aljazeera.com/economy/2016/11/10/navinder-singh-sarao-pleads-guilty-in-flash-crash-case",
+  "https://finance.yahoo.com/quote/%5EDJI/history/"
+ ]
+}

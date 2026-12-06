@@ -669,5 +669,14 @@
   "slug": "2026-12-06-manana-kerviel-socgen",
   "gancho": "Un empleado de banco apostó 50.000 millones de euros, más de lo que valía su propio banco.",
   "formula": "25 El resultado ajeno"
+ },
+ {
+  "fecha": "2026-12-06",
+  "empresa": "Wall Street (Flash Crash 2010 / Dow Jones)",
+  "caso": "6-may-2010: Flash Crash, el Dow Jones llega a caer 998,5 puntos (~9 %) en minutos y se esfuma cerca de 1 billón $; Accenture cotiza a un centavo; recupera casi todo en media hora y cierra -3,19 % (10.520,32); en 2015 EE. UU. acusa al trader londinense Navinder Sarao, que se declara culpable en 2016 (fin de semana, 19:30)",
+  "formato": "reel",
+  "slug": "flash-crash-2010",
+  "gancho": "En mayo de 2010, el Dow Jones se hundió casi 1.000 puntos en unos minutos.",
+  "formula": "1 Confesión de coste (cifra brutal delante)"
  }
 ]
