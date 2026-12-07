@@ -1,0 +1,232 @@
+{
+ "formato": "terminal",
+ "slug": "manana-draghi-ibex-2012",
+ "company": "Bolsa española (Ibex 35, Draghi 2012)",
+ "tipo": "historia",
+ "hook_formula": "23 La estadística",
+ "hook": {
+  "top": "El Ibex 35, julio de 2012",
+  "big": "+13%",
+  "bottom": "en 3 días, por 3 palabras",
+  "color": "green",
+  "photo": "img/draghi.jpg"
+ },
+ "portada": {
+  "titulo": "Draghi salvó al Ibex",
+  "big": "+13%",
+  "sub": "EN 3 DÍAS · JULIO 2012",
+  "photo": "img/draghi.jpg",
+  "color": "green",
+  "tag": "HISTORIA"
+ },
+ "ticker": [
+  [
+   "IBEX 26-JUL-2012",
+   6.06
+  ],
+  [
+   "SANTANDER",
+   10.68
+  ],
+  [
+   "BBVA",
+   10.84
+  ],
+  [
+   "FTSE MIB",
+   5.62
+  ],
+  [
+   "EURO STOXX 50",
+   4.26
+  ],
+  [
+   "CAC 40",
+   4.07
+  ],
+  [
+   "DAX",
+   2.75
+  ],
+  [
+   "S&P 500",
+   1.65
+  ]
+ ],
+ "series": {
+  "ibex": {
+   "name": "Ibex 35",
+   "sub": "jun - jul 2012 · cierre diario",
+   "pre": "",
+   "close": [
+    6065.0,
+    6239.5,
+    6267.8,
+    6418.9,
+    6438.1,
+    6552.0,
+    6516.4,
+    6522.5,
+    6615.3,
+    6696.0,
+    6719.0,
+    6519.9,
+    6693.9,
+    6796.1,
+    6773.5,
+    6876.3,
+    6624.0,
+    6528.4,
+    6666.9,
+    6721.7,
+    7102.2,
+    7124.0,
+    7219.5,
+    7168.5,
+    6954.2,
+    6738.9,
+    6688.3,
+    6726.9,
+    6805.9,
+    6630.1,
+    6664.6,
+    6532.1,
+    6558.2,
+    6591.2,
+    6632.6,
+    6246.3,
+    6177.4,
+    5956.3,
+    6004.9,
+    6368.8,
+    6617.6,
+    6801.8
+   ],
+   "labels": [
+    [
+     0,
+     "jun 12"
+    ],
+    [
+     21,
+     "jul 12"
+    ]
+   ]
+  }
+ },
+ "lines": [
+  {
+   "say": "Tres palabras hicieron subir al Ibex un trece por ciento en solo tres días.",
+   "show": "Tres palabras hicieron subir al Ibex un 13 % en solo tres días.",
+   "v": {
+    "type": "titular",
+    "photo": "img/bolsa.jpg",
+    "heads": [
+     {
+      "tag": "HISTORIA",
+      "text": "El Ibex sube un 13 % en 3 días"
+     },
+     {
+      "tag": "JULIO 2012",
+      "text": "Gracias a tres palabras"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Julio de dos mil doce: España rozaba el rescate, y la prima de riesgo, casi seiscientos cuarenta puntos.",
+   "show": "Julio de 2012: España rozaba el rescate, y la prima de riesgo, casi 640 puntos.",
+   "v": {
+    "type": "cifra",
+    "value": 638,
+    "dec": 0,
+    "suffix": " pb",
+    "label": "prima de riesgo, récord del euro",
+    "color": "red",
+    "photo": "img/bolsa.jpg",
+    "name": "Bolsa de Madrid"
+   }
+  },
+  {
+   "say": "Entonces Mario Draghi, jefe del Banco Central Europeo, promete hacer lo que haga falta por el euro.",
+   "show": "Entonces Mario Draghi, jefe del Banco Central Europeo, promete hacer lo que haga falta por el euro.",
+   "v": {
+    "type": "titular",
+    "photo": "img/draghi.jpg",
+    "heads": [
+     {
+      "tag": "26 JULIO 2012",
+      "text": "Whatever it takes"
+     },
+     {
+      "tag": "BCE",
+      "text": "Lo que haga falta por el euro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Mira la gráfica: venía de mínimos desde mil novecientos noventa y siete, y ese día se disparó un seis por ciento.",
+   "show": "Mira la gráfica: venía de mínimos desde 1997, y ese día se disparó un 6 %.",
+   "v": {
+    "type": "grafica",
+    "serie": "ibex",
+    "titulo": "Ibex 35",
+    "draw": 0.65,
+    "marca": {
+     "dias": 3,
+     "texto": "+13,3 %"
+    }
+   }
+  },
+  {
+   "say": "En septiembre ya rozaba los ocho mil puntos, un treinta y cuatro por ciento más.",
+   "show": "En septiembre ya rozaba los 8.000 puntos, un 34 % más.",
+   "v": {
+    "type": "barras",
+    "titulo": "Ibex 35 · cierre",
+    "items": [
+     [
+      "24 jul 2012 · mínimo",
+      5956.3,
+      "5.956",
+      "dim"
+     ],
+     [
+      "12 sep 2012",
+      7992.1,
+      "7.992",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "La gran pregunta: ¿se puede salvar la bolsa solo con palabras?",
+   "show": "La gran pregunta: ¿se puede salvar la bolsa solo con palabras?",
+   "v": {
+    "type": "titular",
+    "photo": "img/draghi.jpg",
+    "heads": [
+     {
+      "tag": "LA GRAN PREGUNTA",
+      "text": "¿Se salva la bolsa con palabras?"
+     }
+    ],
+    "texto": "No es recomendación de inversión"
+   }
+  }
+ ],
+ "caption": "Ibex 35 y Mario Draghi: las tres palabras que hicieron subir a la bolsa española un 13 % en tres días 📈\n\n👉 En julio de 2012 España rozaba el rescate: la prima de riesgo llegó a unos 638 puntos y el 24 de julio el Ibex 35 cerró en 5.956,3 puntos, su mínimo desde 1997\n👉 El 26 de julio, en Londres, el presidente del BCE, Mario Draghi, prometió hacer \"lo que haga falta\" para salvar el euro (\"whatever it takes\"): ese día el Ibex se disparó un 6 %, con Santander y BBVA subiendo más de un 10 %\n👉 En tres sesiones el Ibex ganó un 13 %, y el 12 de septiembre ya cerraba en 7.992 puntos, un 34 % por encima de su mínimo. Una de las grandes historias de la bolsa española y de la crisis del euro\n\n¿Crees que un banco central puede salvar la bolsa solo con palabras? Te leo en comentarios 👇\n\nSíguenos para entender la bolsa cada día, dale a like y guárdalo 📌\nInformación divulgativa. No es recomendación de inversión.\n\n#bolsa #inversion #ibex35 #draghi #primaderiesgo",
+ "alt": "Reel sobre el Ibex 35 y Mario Draghi en julio de 2012: con la prima de riesgo en récord y el Ibex en mínimos desde 1997, el 'whatever it takes' del BCE disparó la bolsa española un 6 % en un día y un 13 % en tres sesiones. Historia de la bolsa explicada.",
+ "sources": [
+  "https://finance.yahoo.com/quote/%5EIBEX/history/ (cierres diarios jun-sep 2012)",
+  "https://www.estrategiasdeinversion.com/analisis/bolsa-y-mercados/acciones-para-invertir/dos-anos-del-dia-d-n-237495",
+  "https://www.idealista.com/news/node/747388",
+  "https://orain.eus/es/actualidad/economia/2012/07/26/prima-de-riesgo--la-prima-de-riesgo-cae-por-debajo-de-600-puntos/",
+  "https://www.lagaceta.com.ar/nota/502231/economia/temor-al-colapso-espana-desplomo-bolsas.html",
+  "https://www.libertaddigital.com/libremercado/2012-07-23/la-prima-de-riesgo-y-el-ibex-llevan-a-espana-al-limite-1276464475/",
+  "https://www.df.cl/mercados/aparecen-senales-positivas-en-espana-y-brasil",
+  "https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html"
+ ]
+}

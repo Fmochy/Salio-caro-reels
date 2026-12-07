@@ -678,5 +678,15 @@
   "slug": "flash-crash-2010",
   "gancho": "En mayo de 2010, el Dow Jones se hundió casi 1.000 puntos en unos minutos.",
   "formula": "1 Confesión de coste (cifra brutal delante)"
+ },
+ {
+  "fecha": "2026-12-07",
+  "empresa": "Bolsa española (Ibex 35, Draghi 2012)",
+  "caso": "24-jul-2012: el Ibex 35 cierra en 5.956,3 (mínimo desde 1997) con la prima de riesgo en récord (~638 pb); 26-jul Draghi promete en Londres hacer 'whatever it takes' por el euro y el Ibex sube un 6,06 % (Santander y BBVA +10 %); +13,3 % en tres sesiones (6.801,8 el 30-jul) y 7.992,1 el 12-sep (+34 % desde el mínimo)",
+  "formato": "reel",
+  "franja": "11:30",
+  "slug": "manana-draghi-ibex-2012",
+  "gancho": "Tres palabras hicieron subir al Ibex un 13 % en solo tres días.",
+  "formula": "23 La estadística"
  }
 ]
