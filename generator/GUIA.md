@@ -901,18 +901,18 @@ Antes de generar, repasa `say`, `show` y `caption`:
 ## 8. Aprendizajes de la cuenta (lo actualiza la auditoría semanal; tiene prioridad sobre las reglas generales)
 
 <!-- APRENDIZAJES:INICIO -->
-Auditoría 30-11-2026 · 35 reels con datos en Metricool (2-nov a 29-nov; mediana 132 vis.). Solo 6 pasan de 4×; el resto, 0,9–2×.
-- Top: Solaria 9,9× (1.300 vis., "se hundió un 98 % y luego multiplicó por 100"), S&P 500 2008 7,1×, Nasdaq puntocom 6,7×, Ibex +14 % 2010 5,9×, Ibex 2007 5,8×, Pescanova 4,3×.
-  Prioridad nº 1: crac o récord HISTÓRICO de un ÍNDICE (Ibex, S&P, Nasdaq) o una historia española con giro (caída brutal y luego remontada, o escándalo).
-- La plantilla "X llegó a perder un N % y tardó N años" aplicada a UNA empresa extranjera se queda en ~1× (Cisco, Microsoft, Tesla, Nokia 1,6×, Nvidia 1,5×).
-  No la uses dos días seguidos; si es empresa, que tenga giro o drama (quiebra, fraude, rebote x10) y dilo en la 1ª frase.
-- Funciona también el superlativo histórico ("mayor subida de su historia": Ibex 2010 5,9×), pero NO aplicado a actualidad (Anthropic OPV 0,3×).
-- Actualidad "hoy" (23 La estadística, 11 reels): mediana 0,89×, 26–41 % de vista >3 s frente a 46–62 % del top. Solo si el movimiento es histórico.
-- Top = 10–14 s de visionado medio; peores = 3–5 s. Abre con la cifra más brutal en el primer segundo, sin contexto previo.
-- Compartidos 4 y guardados 11 en 35 reels; seguidores de 1 a 10 en el mes y solo +1 la última semana, aunque Solaria llegó a 1.124 personas:
-  sigue siendo problema de perfil (bio, foto, reels fijados), no de gancho. Mantén una sola llamada al final ("Sigue a @cerro.en.rojo: un crac de la bolsa cada día").
-- Siguen faltando reels en Metricool (Meta, Amazon, Bitcoin, Petróleo, Citigroup…), Netflix tiene 1 vis., Tesla salió sin caption y las horas van de 06:26 a 20:31:
-  verifica que cada reel queda programado a 11:30/19:30 con caption. Los domingos concentran 3 de los 5 mejores (dato débil, n=5).
+Auditoría 07-12-2026 · 33 reels con datos en Metricool (9-nov a 5-dic; mediana 137 vis.). Solo 5 pasan de 4×; el resto, 0,3–1,9×.
+- Top: Elecciones 29-N e Ibex 10,4× (1.427 vis.), Solaria 9,5×, Sabadell "25 céntimos y hoy x14" 9,0×, Ibex +14 % 2010 5,7×, Pescanova 4,1×. Los 5 son ESPAÑOLES.
+  Prioridad nº 1: historia española con giro (hundimiento y remontada, quiebra, escándalo) o hito histórico del Ibex. Mínimo 1 reel español al día.
+- Actualidad solo si es un hecho nacional que toca a todos (elecciones, rescate, Ibex en récord) y con un dato histórico ("9 de 10 veces cayó").
+  Evita el "hoy" de tecnológicas de EE. UU. o de un valor suelto: CoreWeave 0,6×, Ibex hoy +2 % 0,8×, Acciona 1,0×, Nvidia hoy 1,1×.
+- Empresa extranjera con la plantilla "llegó a perder un N %" se queda en ~1× (Alibaba 1,3×, Wirecard, Microsoft, Cisco, VW, Facebook 0,9×). Máx. 1 cada 2 días.
+- Índices extranjeros también flojean ahora (S&P covid 1,2×, Nikkei 0,9×, China 0,9×). Evita "empezar a mitad de frase" (Apple 0,6×) y el superlativo de actualidad (Anthropic 0,3×).
+- Retención = la palanca: top 11–14 s de visionado medio y 38–43 % de salto en 3 s; peores 3–6 s y 60–76 %. Cifra brutal + nombre español en el 1er segundo.
+- Compartidos 3 y guardados 8 en 33 reels; seguidores de 7 a 12 en 28 días (+2 esta semana) aunque 3 reels pasaron de 1.100 personas:
+  sigue siendo problema de perfil (bio, foto, reels fijados con los 3 virales españoles), no de gancho. Una sola llamada final a seguir.
+- Operativa: faltan en Metricool los reels del 6-dic, Netflix tiene 1 vis., Tesla salió sin caption y las horas van de 06:26 a 20:31: verifica 11:30/19:30 con caption.
+- Día de la semana: los 5 mejores caen en lun, lun, mié, vie y dom → sin patrón.
 <!-- APRENDIZAJES:FIN -->
 
 ## 9. Ejemplo antiguo de tarjetas (NO lo imites en longitud ni formato: manda la sección 3c)
